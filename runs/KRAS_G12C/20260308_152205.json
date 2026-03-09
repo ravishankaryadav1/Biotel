@@ -1,0 +1,5044 @@
+{
+  "query": "KRAS G12C",
+  "run_at": "2026-03-08T15:22:05.269919",
+  "events": [
+    {
+      "event_id": "e3061e1fccb9a448",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Cetuximab co-treatment with KRAS G12C inhibitors fulzerasib and sotorasib in human KRAS G12C non-small cell lung cancer cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41786688/",
+      "published_at": "2026 Mar 5",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [
+        "cetuximab",
+        "fulzerasib",
+        "sotorasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.317,
+      "success_score": 0.49,
+      "confidence": 0.5,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "Cell Death Discov",
+        "pmid": "41786688"
+      }
+    },
+    {
+      "event_id": "cf5b19f9a932531e",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "A Systematic Review of the Efficacy of KRAS p.G12C Inhibitors in Metastatic Colorectal Cancer: The Current State of Science.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41784211/",
+      "published_at": "2026 Mar 5",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__the-current-state-of",
+      "novelty_score": 0.231,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cancer Invest",
+        "pmid": "41784211"
+      }
+    },
+    {
+      "event_id": "18cb3d2fcaef3ecc",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Optimization of \u03b1-Fluoro, \u03b2-Heteroaryl Acrylamide Warheads for KRAS(G12C) Active-State Inhibition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41770619/",
+      "published_at": "2026 Mar 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__\u03b2-heteroaryl-acrylam",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Med Chem",
+        "pmid": "41770619"
+      }
+    },
+    {
+      "event_id": "40b5dd257b3c6a6b",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Optimization of Covalent Warhead Trajectory for KRAS(G12C) Active-State Inhibition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41769786/",
+      "published_at": "2026 Mar 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__optimization-of-cova",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Med Chem",
+        "pmid": "41769786"
+      }
+    },
+    {
+      "event_id": "56152395dfa66584",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Discovery and Optimization of a Potent, Efficacious, and Brain-Penetrant Inhibitor of KRAS G12C.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41769711/",
+      "published_at": "2026 Mar 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__brain-penetrant-inhi",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Med Chem",
+        "pmid": "41769711"
+      }
+    },
+    {
+      "event_id": "679dec59cb9c7098",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Discovery and Characterization of Divarasib (GDC-6036), a Potent Covalent Inhibitor of KRAS G12C.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41766690/",
+      "published_at": "2026 Mar 2",
+      "summary": "",
+      "company_names": [
+        "Characterization of Divarasib"
+      ],
+      "compound_names": [
+        "GDC-6036",
+        "divarasib"
+      ],
+      "targets": [
+        "GDC",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "gdc__characterization-of-",
+      "novelty_score": 0.237,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "J Med Chem",
+        "pmid": "41766690"
+      }
+    },
+    {
+      "event_id": "756da7af6940d779",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Retrospective Comparison of Operational Metrics Across Diagnostic Approaches for Molecular Testing in Lung and Colon Cancers in a Community-Based Setting.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41759898/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "Operational Metrics Across Diagnostic Approaches for Molecular Testing"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Arch Pathol Lab Med",
+        "pmid": "41759898"
+      }
+    },
+    {
+      "event_id": "e41cfb93d9af3184",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Daraxonrasib (RMC-6236) is an effective targeted therapy for RAS -mutant neuroblastoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41756844/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "RAS"
+      ],
+      "compound_names": [
+        "RMC-6236",
+        "daraxonrasib"
+      ],
+      "targets": [
+        "RAS",
+        "RMC"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "ras__ras",
+      "novelty_score": 0.237,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "bioRxiv",
+        "pmid": "41756844"
+      }
+    },
+    {
+      "event_id": "38c340b7956d7027",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "A novel Dual-guide CRISPR-Cas13 strategy improves specificity for single-nucleotide variant detection.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41755633/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "Nucleic Acids Res 41755633"
+      ],
+      "compound_names": [],
+      "targets": [
+        "CRISPR"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "crispr__nucleic-acids-res-41",
+      "novelty_score": 0.197,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Nucleic Acids Res",
+        "pmid": "41755633"
+      }
+    },
+    {
+      "event_id": "a73dab86ddba6ba7",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Genomic Profile of Non-Small Cell Lung Cancer in a Spanish Cohort: A 2-Year Descriptive Study Using Next-Generation Sequencing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41751593/",
+      "published_at": "2026 Feb 9",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Genes (Basel)",
+        "pmid": "41751593"
+      }
+    },
+    {
+      "event_id": "9c5f137a6fa250f7",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Covalent drug discovery: Progress against key targets, emerging strategies and lessons learnt.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41736234/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Br J Pharmacol",
+        "pmid": "41736234"
+      }
+    },
+    {
+      "event_id": "86939c0fe9196f08",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "The GENEVA platform models tumor mosaicism to reveal variations of responses to KRAS inhibitors and identify improved drug combinations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41735640/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "GENEVA",
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "geneva__kras",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Nat Cancer",
+        "pmid": "41735640"
+      }
+    },
+    {
+      "event_id": "294831b0a7b993b5",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Synthetic gene circuits that selectively target RAS-driven cancers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41733988/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "RAS"
+      ],
+      "compound_names": [],
+      "targets": [
+        "RAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "ras__ras",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Elife",
+        "pmid": "41733988"
+      }
+    },
+    {
+      "event_id": "5002de52b1fd27d1",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Treating Pancreatic Ductal Adenocarcinoma: The Targeted Revolution is Here.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41731281/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Pancreatic Ductal Adenocarcinoma"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Drugs",
+        "pmid": "41731281"
+      }
+    },
+    {
+      "event_id": "071c8285ddb424a7",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41726934/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [
+        "ADT-030"
+      ],
+      "compound_names": [
+        "ADT-030"
+      ],
+      "targets": [
+        "ADT",
+        "PDE10"
+      ],
+      "indications": [
+        "Pancreatic Ductal Adenocarcinoma"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "adt__adt-030",
+      "novelty_score": 0.397,
+      "success_score": 0.49,
+      "confidence": 0.6,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "bioRxiv",
+        "pmid": "41726934"
+      }
+    },
+    {
+      "event_id": "4b2a5102cd13cfb1",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "KRAS, NRAS and BRAF Mutational Landscape in Serbian Early-Onset Colorectal Cancer Patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41719060/",
+      "published_at": "2026 Jan-D",
+      "summary": "",
+      "company_names": [
+        "BRAF Mutational Landscape"
+      ],
+      "compound_names": [],
+      "targets": [
+        "BRAF",
+        "KRAS",
+        "NRAS"
+      ],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "braf__braf-mutational-land",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cancer Control",
+        "pmid": "41719060"
+      }
+    },
+    {
+      "event_id": "28fbfc80847306bd",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "The polyamine inhibitor SAM486A increases the efficacy of adagrasib in non-small cell lung cancer cells harboring KRAS(G12C) mutation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41715254/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [
+        "adagrasib"
+      ],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras",
+      "novelty_score": 0.317,
+      "success_score": 0.49,
+      "confidence": 0.5,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "Biol Res",
+        "pmid": "41715254"
+      }
+    },
+    {
+      "event_id": "450d3980da062abd",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Advances in immunotherapy for colorectal cancer: overcoming resistance in mismatch repair-proficient tumors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41715188/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cancer Cell Int",
+        "pmid": "41715188"
+      }
+    },
+    {
+      "event_id": "ea68b6868c8257b8",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "KRAS G12C inhibitors versus chemotherapy in second line and beyond in adults with advanced or metastatic non-small cell lung cancer (NSCLC) harbouring the KRAS G12C mutation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41700598/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cochrane Database Syst Rev",
+        "pmid": "41700598"
+      }
+    },
+    {
+      "event_id": "af330c8f836ecfe7",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "KRAS Inhibition in Non-Small Cell Lung Cancer with Central Nervous System Involvement: Current Evidence and Future Directions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41697929/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Oncol Res Treat",
+        "pmid": "41697929"
+      }
+    },
+    {
+      "event_id": "daad8a003be69723",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Cotargeting DNA topoisomerase II enhances efficacy of RAS-targeted therapy in KRAS-mutant cancer models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41697749/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [
+        "RAS"
+      ],
+      "compound_names": [],
+      "targets": [
+        "DNA",
+        "KRAS",
+        "RAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "dna__ras",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Clin Invest",
+        "pmid": "41697749"
+      }
+    },
+    {
+      "event_id": "9b25424d24ad228c",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Targeting class I HDACs suppresses oncogenic vulnerabilities and potentiates KRAS/MAPK pathway inhibitors in KRAS-mutant cancers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41692243/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [
+        "Adv Res 41692243"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "MAPK"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__adv-res-41692243",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Adv Res",
+        "pmid": "41692243"
+      }
+    },
+    {
+      "event_id": "49d5fe69854952ed",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "TTF-1 expression in lung adenocarcinoma: clinicopathologic, genomic, and immunophenotypic correlates and outcomes to immunotherapy-based treatments and KRAS(G12C) inhibitors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41690367/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [
+        "KRAS(G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "TTF"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras(g12c",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Thorac Oncol",
+        "pmid": "41690367"
+      }
+    },
+    {
+      "event_id": "4f58118a4b394555",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Only time will tell: Modelling the kinetics of covalent inhibitors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41679291/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Br J Pharmacol",
+        "pmid": "41679291"
+      }
+    },
+    {
+      "event_id": "97cb81645219d963",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Genomic landscape of stage 0-IA lung adenocarcinoma identified by on-site reflex targeted NGS.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41671632/",
+      "published_at": "2026 Mar",
+      "summary": "",
+      "company_names": [
+        "NGS"
+      ],
+      "compound_names": [],
+      "targets": [
+        "NGS"
+      ],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "ngs__ngs",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Lung Cancer",
+        "pmid": "41671632"
+      }
+    },
+    {
+      "event_id": "95f1cffe72d9f419",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Genomic alterations and their correlation with metabolic-related genes in lung cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41670818/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Clin Transl Oncol",
+        "pmid": "41670818"
+      }
+    },
+    {
+      "event_id": "7bbfb80dbcdb30be",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Abrogation of Oncogenic RAS Signaling by a RAS(ON) Inhibitor Doublet Primes Immune-refractory KRAS G12C-mutant NSCLC for Immune Checkpoint Blockade.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41670434/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [
+        "Abrogation of Oncogenic RAS Signaling",
+        "Immune Checkpoint Blockade"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "RAS"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__abrogation-of-oncoge",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cancer Discov",
+        "pmid": "41670434"
+      }
+    },
+    {
+      "event_id": "98410eff5722a6c0",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Therapeutic strategies for KRAS G12C-mutant non-small cell lung cancer: from bench to bedside and beyond.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41668807/",
+      "published_at": "2025",
+      "summary": "",
+      "company_names": [
+        "Front Pharmacol"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__front-pharmacol",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Front Pharmacol",
+        "pmid": "41668807"
+      }
+    },
+    {
+      "event_id": "6b0e6aeb57f6d579",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Mutant KRAS vaccine with dual checkpoint blockade in resected pancreatic cancer: a phase I trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41667470/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": "Phase I",
+      "modality": null,
+      "program_id": "kras",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Nat Commun",
+        "pmid": "41667470"
+      }
+    },
+    {
+      "event_id": "061af7cdf6a3c129",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Evaluating Post-Progression Survival in the Context of Progression-Free Survival Benefits: A Revisit of the CodeBreaK200 Design.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41665865/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [
+        "the Context of Progression-Free Survival",
+        "Evaluating Post-Progression Survival"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Ther Innov Regul Sci",
+        "pmid": "41665865"
+      }
+    },
+    {
+      "event_id": "1a9bf92110a6f2b1",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Therapeutic advances with KRAS(G12C) inhibitors and combination strategies in non-small cell lung cancer brain metastases.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41663526/",
+      "published_at": "2026 Feb 9",
+      "summary": "",
+      "company_names": [
+        "KRAS(G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras(g12c",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cancer Gene Ther",
+        "pmid": "41663526"
+      }
+    },
+    {
+      "event_id": "62c371718d8864fc",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Clinico-genomic characterization of RAS-mutant acute myeloid leukemia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41661304/",
+      "published_at": "2026 Feb 9",
+      "summary": "",
+      "company_names": [
+        "RAS"
+      ],
+      "compound_names": [],
+      "targets": [
+        "RAS"
+      ],
+      "indications": [
+        "Leukemia"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "ras__ras",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Ann Hematol",
+        "pmid": "41661304"
+      }
+    },
+    {
+      "event_id": "b1beb05e479b885c",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "The efficacy and predictive factors of first-line immune checkpoint inhibitors for advanced non-small cell lung cancer with driver or non-driver gene alterations: a retrospective cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41660470/",
+      "published_at": "2026 Jan 3",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Thorac Dis",
+        "pmid": "41660470"
+      }
+    },
+    {
+      "event_id": "8c45e2e651c438b4",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "An Evaluation of Endobronchial Ultrasound-Transbronchial Needle Aspiration (EBUS-TBNA): Molecular Diagnoses and Patient Satisfaction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41658662/",
+      "published_at": "2026 Jan",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "EBUS",
+        "TBNA"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "ebus",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cureus",
+        "pmid": "41658662"
+      }
+    },
+    {
+      "event_id": "a645429f661f5d18",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "RAF1 as a standalone therapeutic target in KRAS-driven lung adenocarcinoma: No added efficacy from co-targeting ARAF, EGFR, or DDR1.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41650121/",
+      "published_at": "2026",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "ARAF",
+        "DDR1",
+        "EGFR",
+        "KRAS",
+        "RAF1"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "araf",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "PLoS One",
+        "pmid": "41650121"
+      }
+    },
+    {
+      "event_id": "d7d63c38b6ef8be0",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Targeted therapy-induced chromosomal instability dictates mitotic dependency on Aurora Kinase A.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41648614/",
+      "published_at": "2026 Jan 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "bioRxiv",
+        "pmid": "41648614"
+      }
+    },
+    {
+      "event_id": "d7491f59b79843be",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "A stratified two-stage tumor molecular profiling algorithm to identify clinically actionable molecular alterations in pancreatic cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41646477/",
+      "published_at": "2025 Mar",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "ESMO"
+      ],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "esmo",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "ESMO Gastrointest Oncol",
+        "pmid": "41646477"
+      }
+    },
+    {
+      "event_id": "ff4c10652f0d4720",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Tumor microenvironment changes after treatment with avelumab and immune-stimulating agent combinations in patients with advanced solid tumors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41646361/",
+      "published_at": "2026 Jan 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [
+        "avelumab"
+      ],
+      "targets": [],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.177,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "Res Sq",
+        "pmid": "41646361"
+      }
+    },
+    {
+      "event_id": "d8905df57d118d76",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Spectrum of KRAS variants in primary lung mucinous adenocarcinoma: implications for diagnosis, testing, and therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41644317/",
+      "published_at": "2026 Jan 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Am Soc Cytopathol",
+        "pmid": "41644317"
+      }
+    },
+    {
+      "event_id": "1d0ccfb00b2fce46",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Tumor immune microenvironment facilitates resistance to KRAS G12C inhibitor sotorasib by altered PD-L1 expression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41638869/",
+      "published_at": "2026 Feb 4",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "PD-L1"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.237,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "J Immunother Cancer",
+        "pmid": "41638869"
+      }
+    },
+    {
+      "event_id": "be16515f1e9538ed",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Genomic Characterization of Lung Cancer in Never-Smokers Using Deep Learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41638573/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "Never-Smokers Using Deep Learning"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Mod Pathol",
+        "pmid": "41638573"
+      }
+    },
+    {
+      "event_id": "43e12bceccc37318",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Kras G12C- and G12D-driven lung cancers differ in oncogenic potency, immunogenicity, and relapse after Kras inhibition in mouse models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41637523/",
+      "published_at": "2026 Feb 4",
+      "summary": "",
+      "company_names": [
+        "Sci Transl Med 41637523"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__sci-transl-med-41637",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Sci Transl Med",
+        "pmid": "41637523"
+      }
+    },
+    {
+      "event_id": "9f7d2804e464438b",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Exploring the GDP binding to KRas (WT, G12C, G12D, G12R, and G12V) and bound with MRTX1133 using steered molecular dynamics.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41636798/",
+      "published_at": "2026 Feb",
+      "summary": "",
+      "company_names": [
+        "G12C",
+        "G12D"
+      ],
+      "compound_names": [
+        "MRTX1133"
+      ],
+      "targets": [
+        "GDP",
+        "KRAS",
+        "MRTX1133"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "gdp__g12c",
+      "novelty_score": 0.237,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "Eur Biophys J",
+        "pmid": "41636798"
+      }
+    },
+    {
+      "event_id": "40b3ab8a979a2012",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Case report: Immune checkpoint inhibitor-induced fulminant diabetic ketoacidosis: a case-based review and considerations for immunotherapy discontinuation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41635837/",
+      "published_at": "2025",
+      "summary": "",
+      "company_names": [
+        "Immune",
+        "Front"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.097,
+      "success_score": 0.34,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Front Immunol",
+        "pmid": "41635837"
+      }
+    },
+    {
+      "event_id": "3b628b0153aa9080",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Efficacy of first-line immunochemotherapy across KRAS mutation subtypes in advanced lung adenocarcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41634944/",
+      "published_at": "2026 Feb 3",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__int-j-cancer-4163494",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Int J Cancer",
+        "pmid": "41634944"
+      }
+    },
+    {
+      "event_id": "3a5cd0d82d2674ca",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Design and Synthesis of KRAS(G12C) Inhibitors for Antitumor Evaluation Harboring Combination Therapy with Nrf2, PARP-7, and Pan-USP Inhibitors to Alleviate Drug Resistance Synergistically.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41633936/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "Pan-USP Inhibitors to Alleviate Drug Resistance Synergistically"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "PARP",
+        "USP"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__pan-usp-inhibitors-t",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Med Chem",
+        "pmid": "41633936"
+      }
+    },
+    {
+      "event_id": "e5fbcfb0087b01a0",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Clinical characteristics and prognostic outcomes in KRAS-mutant non-small cell lung cancer: A real-world study with or without COPD comorbidity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41633085/",
+      "published_at": "2026",
+      "summary": "",
+      "company_names": [
+        "COPD"
+      ],
+      "compound_names": [],
+      "targets": [
+        "COPD",
+        "KRAS"
+      ],
+      "indications": [
+        "Copd",
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "copd__copd",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cancer Treat Res Commun",
+        "pmid": "41633085"
+      }
+    },
+    {
+      "event_id": "dc732b1faf2476ad",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Molecular Advances in Gastrointestinal Pathology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41633080/",
+      "published_at": "2026 Jan 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Semin Diagn Pathol",
+        "pmid": "41633080"
+      }
+    },
+    {
+      "event_id": "1050a2b079abd10c",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "AKR1B10 reprograms neutrophils by histone lactylation to foster immune evasion in KRAS(G12C) mutation colorectal cancer liver metastasis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41630031/",
+      "published_at": "2026 Feb 3",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Colorectal Cancer",
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__j-exp-clin-cancer-re",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Exp Clin Cancer Res",
+        "pmid": "41630031"
+      }
+    },
+    {
+      "event_id": "ca11a73df70ee8db",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Covalent inhibitor design confers activity against both GDP- and GTP-bound forms of KRAS G12C.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41620418/",
+      "published_at": "2026 Jan 3",
+      "summary": "",
+      "company_names": [
+        "GTP"
+      ],
+      "compound_names": [],
+      "targets": [
+        "GDP",
+        "GTP",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "gdp__gtp",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Nat Commun",
+        "pmid": "41620418"
+      }
+    },
+    {
+      "event_id": "594b310e2a2c7e53",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Risk stratification by minimal residual disease detection and ctDNA dynamics from personalised assays in stage II-III colorectal cancer in a UK multi-centre prospective study (TRACC Part B)",
+      "url": "https://doi.org/10.21203/rs.3.rs-8574150/v1",
+      "published_at": "2026-02-10",
+      "summary": "<title>Abstract</title>  <p>  Background  Circulating tumour DNA (ctDNA) detects minimal residual disease (MRD) and predicts recurrence in resected colorectal cancer (CRC), with implications for adjuvant chemotherapy (ACT) decision-making. Longitudinal ctDNA quantification and dynamics are less well...",
+      "company_names": [
+        "MRD"
+      ],
+      "compound_names": [],
+      "targets": [
+        "ACT",
+        "DNA",
+        "MRD",
+        "TRACC"
+      ],
+      "indications": [
+        "Colorectal Cancer",
+        "Crc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "act__crc",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8574150/v1"
+      }
+    },
+    {
+      "event_id": "05b6aae8c84f6dd6",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of Prevalence of HER3 Expression in Non-Small Cell Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05769764",
+      "published_at": "2022-12-19",
+      "summary": "There is currently a lack of published HER3 expression prevalence data among non-small cell lung cancer (NSCLC) patients. The estimation of HER3 expression prevalence in this population using archival tissue samples and the assessment of associated patient characteristics in real world (RW) data wil...",
+      "company_names": [
+        "Daiichi Sankyo"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER3"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her3__daiichi-sankyo",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT05769764",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "Daiichi Sankyo"
+      }
+    },
+    {
+      "event_id": "477cb11dadc3e702",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Clinical Study of MK-1084 With Other Treatments for Non-small Cell Lung Cancer (MK-3475-01F)",
+      "url": "https://clinicaltrials.gov/study/NCT07286149",
+      "published_at": "2026-03-23",
+      "summary": "Researchers want to learn if MK-1084, the study medicine, can treat advanced or metastatic non-squamous NSCLC. MK-1084 is a targeted therapy, which is a treatment that works to control how specific types of cancer cells grow and spread. The goals of this study are to learn:\n\n* About the safety of MK...",
+      "company_names": [
+        "Merck Sharp & Dohme LLC"
+      ],
+      "compound_names": [
+        "MK-1084",
+        "MK-3475"
+      ],
+      "targets": [
+        "LLC"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "llc__cell-lung-cancer",
+      "novelty_score": 0.372,
+      "success_score": 0.642,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07286149",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Merck Sharp & Dohme LLC"
+      }
+    },
+    {
+      "event_id": "695aee05874393ee",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "DHF-20-1839-2: Clinical Performance Study Protocol for Therascreen\u00ae KRAS RGQ PCR Kit",
+      "url": "https://clinicaltrials.gov/study/NCT06645236",
+      "published_at": "2023-12-22",
+      "summary": "To utilize the therascreen KRAS RGQ PCR Kit, as a screening test in Amgen's Phase 3 Clinical Study Protocol 20210081, in order to identify patients with mCRC KRAS G12C mutation positive tumors to be enrolled in the drug clinical trial. Results of the Phase 3 Amgen Study 20210081 will serve as the ba...",
+      "company_names": [
+        "QIAGEN Gaithersburg, Inc",
+        "mCRC KRAS G12C",
+        "Amgen"
+      ],
+      "compound_names": [],
+      "targets": [
+        "DHF",
+        "KRAS",
+        "KRAS G12C",
+        "PCR",
+        "QIAGEN",
+        "RGQ"
+      ],
+      "indications": [
+        "Crc"
+      ],
+      "trial_phase": "Phase 3",
+      "modality": null,
+      "program_id": "dhf__amgen",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT06645236",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "QIAGEN Gaithersburg, Inc"
+      }
+    },
+    {
+      "event_id": "fad08d99446717e7",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study Evaluating the Safety, Activity, and Pharmacokinetics of Divarasib as a Single Agent or in Combination With Other Anti-Cancer Therapies in Participants With Previously Untreated Advanced or Metastatic Non-Small Cell Lung Cancer With a KRAS G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT05789082",
+      "published_at": "2023-06-20",
+      "summary": "The purpose of this study is to evaluate the safety, pharmacokinetics (PK), and activity of single-agent divarasib or combined with other anti-cancer therapies in participants with previously untreated, advanced or metastatic non-small cell lung cancer (NSCLC)....",
+      "company_names": [
+        "Hoffmann-La Roche"
+      ],
+      "compound_names": [
+        "divarasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__hoffmann-la-roche",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05789082",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Hoffmann-La Roche"
+      }
+    },
+    {
+      "event_id": "1853ff9ba6cb8932",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Neoadjuvant Umbrella Trial for Patients With Unresectable Stage III NSCLC Harboring Rare Mutations.",
+      "url": "https://clinicaltrials.gov/study/NCT06563999",
+      "published_at": "2024-11-01",
+      "summary": "This umbrella trial directed by next generation sequencing (NGS) includes patients with treatment-naive unresectable stage III non-small-cell lung cancer (NSCLC). The aim of the umbrella study is to evaluate the efficacy of induction NGS-directed targeted therapies followed by surgery for stage III ...",
+      "company_names": [
+        "Sun Yat-sen University",
+        "NGS"
+      ],
+      "compound_names": [],
+      "targets": [
+        "NGS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "iii__ngs",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT06563999",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Sun Yat-sen University"
+      }
+    },
+    {
+      "event_id": "6419704bd6f953eb",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study of Efficacy and Safety of JDQ443 Single-agent as First-line Treatment for Patients With Locally Advanced or Metastatic KRAS G12C- Mutated Non-small Cell Lung Cancer With a PD-L1 Expression < 1% or a PD-L1 Expression \u2265 1% and an STK11 Co-mutation.",
+      "url": "https://clinicaltrials.gov/study/NCT05445843",
+      "published_at": "2022-12-06",
+      "summary": "This study aims to evaluate the antitumor activity and safety of JDQ443 single-agent as first-line treatment for participants with locally advanced or metastatic non-small cell lung cancer (NSCLC) whose tumors harbor a KRAS G12C mutation and have a PD-L1 expression \\< 1% (cohort A) or a PD-L1 expres...",
+      "company_names": [
+        "Novartis Pharmaceuticals",
+        "PD-L1 Expression"
+      ],
+      "compound_names": [
+        "JDQ443"
+      ],
+      "targets": [
+        "JDQ443",
+        "KRAS",
+        "KRAS G12C",
+        "PD-L1",
+        "STK11"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Ms",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "jdq443__kras-g12c",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05445843",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Novartis Pharmaceuticals"
+      }
+    },
+    {
+      "event_id": "28cb1d8e09231817",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of mRNA-5671/V941 as Monotherapy and in Combination With Pembrolizumab (V941-001)",
+      "url": "https://clinicaltrials.gov/study/NCT03948763",
+      "published_at": "2019-06-26",
+      "summary": "This study will determine the safety and tolerability and establish a preliminary recommended Phase 2 dose of V941(mRNA-5671/V941) as a monotherapy and in combination with pembrolizumab infusion....",
+      "company_names": [
+        "Merck Sharp & Dohme LLC"
+      ],
+      "compound_names": [
+        "pembrolizumab"
+      ],
+      "targets": [
+        "LLC"
+      ],
+      "indications": [],
+      "trial_phase": "Phase 2",
+      "modality": null,
+      "program_id": "llc__merck",
+      "novelty_score": 0.292,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT03948763",
+        "status": "TERMINATED",
+        "phase": "",
+        "sponsor": "Merck Sharp & Dohme LLC"
+      }
+    },
+    {
+      "event_id": "706e5714cfda649d",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Garsorasib In KRAS G12C Mutant Locally Advanced and Metastatic NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT07294261",
+      "published_at": "2025-12-23",
+      "summary": "This study is aimed to evaluate the efficacy and safety of the Garsorasib combination therapy in KRAS G12C mutant locally advanced and metastatic NSCLC...",
+      "company_names": [
+        "Sun Yat-sen University"
+      ],
+      "compound_names": [
+        "garsorasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07294261",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "",
+        "sponsor": "Sun Yat-sen University"
+      }
+    },
+    {
+      "event_id": "231f76a1f72cf0a7",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Sotorasib in KRAS G12C Mutated, Resectable, Stage Ib-IIIA NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT05400577",
+      "published_at": "2022-07-13",
+      "summary": "This is a single arm study, conducted at two centers, of neoadjuvant sotorasib in treatment na\u00efve patients with stage Ib-IIIa NSCLC. The study will accrue 25 patients in all. Patients must have been deemed surgically resectable and physiologically fit for surgery by a thoracic surgeon prior to enrol...",
+      "company_names": [],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "iiia__fox-chase-cancer-cen",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.7,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05400577",
+        "status": "WITHDRAWN",
+        "phase": "",
+        "sponsor": "Fox Chase Cancer Center"
+      }
+    },
+    {
+      "event_id": "922b0583f36c6038",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Phase I Trial of Adagrasib (MRTX849) in Combination With Cetuximab and Irinotecan in Patients With Colorectal Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05722327",
+      "published_at": "2023-12-06",
+      "summary": "To find the recommended dose of MRTX849 that can be given in combination with cetuximab and irinotecan to patients with colorectal cancer that have a mutation (genetic change) called KRAS G12C....",
+      "company_names": [
+        "NCT05722327 ACTIVE_NOT_RECRUITING"
+      ],
+      "compound_names": [
+        "MRTX849",
+        "adagrasib",
+        "cetuximab"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "MRTX849"
+      ],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": "Phase I",
+      "modality": null,
+      "program_id": "kras__combination-with-cet",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05722327",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "M.D. Anderson Cancer Center"
+      }
+    },
+    {
+      "event_id": "a0fc0e8e394d1095",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Sotorasib Activity in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation (CodeBreak 101)",
+      "url": "https://clinicaltrials.gov/study/NCT04185883",
+      "published_at": "2019-12-17",
+      "summary": "To evaluate the safety and tolerability of sotorasib administered in investigational regimens in adult participants with KRAS p.G12C mutant advanced solid tumors....",
+      "company_names": [
+        "NCT04185883 ACTIVE_NOT_RECRUITING",
+        "G12C Mutation",
+        "KRAS p.G12C",
+        "Amgen"
+      ],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__amgen",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT04185883",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Amgen"
+      }
+    },
+    {
+      "event_id": "b4bca83b28b1edc9",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Rollover Study Evaluating Sotorasib With or Without Panitumumab in Participants With KRAS p.G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT07172919",
+      "published_at": "2026-01-02",
+      "summary": "The primary objective of the study is to evaluate the safety and tolerability of the continuation of sotorasib with or without panitumumab and/or other anti-cancer therapies in participants continuing to derive benefit in Amgen-sponsored protocols....",
+      "company_names": [
+        "Without Panitumumab",
+        "G12C Mutation",
+        "Amgen"
+      ],
+      "compound_names": [
+        "panitumumab",
+        "sotorasib"
+      ],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__amgen",
+      "novelty_score": 0.292,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07172919",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Amgen"
+      }
+    },
+    {
+      "event_id": "2cca86d57e8d2dc3",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Phase Ib Trial of the KRASG12C Inhibitor Adagrasib (MRTX849) in KRAS G12C Mutant Metastatic Pancreatic Cancer Patients",
+      "url": "https://clinicaltrials.gov/study/NCT05634525",
+      "published_at": "2023-05-03",
+      "summary": "To learn if the investigational study drug, adagrasib (also called MRTX849), can help to control pancreatic cancer that has a KRAS G12 mutation. The safety and possible effects of adagrasib will also be studied....",
+      "company_names": [],
+      "compound_names": [
+        "MRTX849",
+        "adagrasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "MRTX849"
+      ],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": "Phase Ib",
+      "modality": null,
+      "program_id": "kras__m.d.-anderson-cancer",
+      "novelty_score": 0.372,
+      "success_score": 0.642,
+      "confidence": 0.7,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05634525",
+        "status": "WITHDRAWN",
+        "phase": "",
+        "sponsor": "M.D. Anderson Cancer Center"
+      }
+    },
+    {
+      "event_id": "383af3fb7cce8efd",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A First-in-Human (FIH) Study to Evaluate the Safety and Tolerability of VVD-159642 in Participants With Advanced Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06804824",
+      "published_at": "2025-02-25",
+      "summary": "A FIH study to evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD), and preliminary anti-tumor activity of VVD-159642, a rat sarcoma viral oncogene-phosphatidylinositol 3-kinase alpha (RAS-PI3K\u03b1) inhibitor, as a single agent and in combination with either sotorasib or tra...",
+      "company_names": [
+        "Evaluate the Safety and Tolerability",
+        "Vividion Therapeutics, Inc.",
+        "RAS-PI3K\u03b1"
+      ],
+      "compound_names": [
+        "VVD-159642",
+        "sotorasib"
+      ],
+      "targets": [
+        "FIH",
+        "RAS",
+        "VVD"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "fih__evaluate-the-safety-",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06804824",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Vividion Therapeutics, Inc."
+      }
+    },
+    {
+      "event_id": "97b44eff953f7b5d",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "An Open-label, Phase 2trial of Sotorasib in KRAS G12C-mutant Non-small-cell Lung Cancer(NSCLC) Patients and a Translational Study to Find Acquired Resistance Mechanism to Sotorasib",
+      "url": "https://clinicaltrials.gov/study/NCT05451056",
+      "published_at": "2022-08-01",
+      "summary": "Lung cancer is the most common type of cancer occurring in both males and females worldwide (WHO statistics, 2018), and the 5-year survival rate for advanced NSCLC is low (between 6% and 33%, depending on the stage. The rat sarcoma (RAS) proto-oncogene has been identified as an oncogenic driver of t...",
+      "company_names": [
+        "Yonsei University",
+        "RAS"
+      ],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "RAS",
+        "WHO"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05451056",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "Yonsei University"
+      }
+    },
+    {
+      "event_id": "455a6e83eeab027b",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Real World Evaluation of Sotorasib Among Chinese Non-Small Cell Lung Cancer Patients",
+      "url": "https://clinicaltrials.gov/study/NCT07143513",
+      "published_at": "2025-08-11",
+      "summary": "The primary objective of this study is to characterize the safety profile of sotorasib....",
+      "company_names": [
+        "Amgen"
+      ],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct07143513__amgen",
+      "novelty_score": 0.232,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07143513",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Amgen"
+      }
+    },
+    {
+      "event_id": "3f6e486ab4029cae",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Prospective Study Utilizing Circulating Cell Free DNA (cfDNA) Use in the Detection of RAS Mutations in Patients With Advanced Colorectal Cancer.",
+      "url": "https://clinicaltrials.gov/study/NCT04775862",
+      "published_at": "2021-02-21",
+      "summary": "Colorectal cancer remains the commonest cancer among men, and third commonest among women in Saudi Arabia . Presentation with metastatic disease occurs in almost one third of patients , with 5-year survival decreasing significantly from 90% in stage 1 to 14% once the disease is metastatic . There is...",
+      "company_names": [
+        "the Detection of RAS Mutations",
+        "National Guard Health Affairs"
+      ],
+      "compound_names": [],
+      "targets": [
+        "DNA",
+        "RAS"
+      ],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "dna__national-guard-healt",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT04775862",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "National Guard Health Affairs"
+      }
+    },
+    {
+      "event_id": "b5601ea04c77d6b5",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT06162221",
+      "published_at": "2024-01-18",
+      "summary": "The purpose of this platform study is to evaluate the safety, tolerability, pharmacokinetics (PK), and preliminary antitumor activity of novel RAS(ON) inhibitors as a monotherapy or combined with Standard(s) of Care (SOC) or with each other.\n\nThe first four subprotocols include the following:\n\nSubpr...",
+      "company_names": [
+        "Revolution Medicines, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "RAS",
+        "SOC"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct06162221__nsclc",
+      "novelty_score": 0.386,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT06162221",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Revolution Medicines, Inc."
+      }
+    },
+    {
+      "event_id": "95027815fb339850",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study of GEC255 in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT05768321",
+      "published_at": "2021-11-04",
+      "summary": "The overall objective of this Phase 1 study is to evaluate the safety, Pharmacokinetics (PK), and anti-tumor activity of daily oral dosing with GEC255 tablets in subjects with advanced solid tumor with Kirsten Rat Sarcoma (KRAS) p.G12C mutation. To determine the recommended Phase 2 dose (RP2D) based...",
+      "company_names": [
+        "GenEros Biopharma Hangzhou Ltd",
+        "G12C"
+      ],
+      "compound_names": [
+        "GEC255"
+      ],
+      "targets": [
+        "GEC255",
+        "KRAS"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 1",
+      "modality": null,
+      "program_id": "gec255__g12c",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05768321",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "GenEros Biopharma Hangzhou Ltd"
+      }
+    },
+    {
+      "event_id": "eb8a63cff79a165f",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "KO-2806 Monotherapy and Combination Therapies in Advanced Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06026410",
+      "published_at": "2023-10-18",
+      "summary": "This first-in-human (FIH) dose-escalation and dose-validation/expansion study will assess KO-2806, a farnesyltransferase inhibitor (FTI), as a monotherapy and in combination, in adult patients with advanced solid tumors....",
+      "company_names": [
+        "Kura Oncology, Inc."
+      ],
+      "compound_names": [
+        "KO-2806"
+      ],
+      "targets": [
+        "FIH",
+        "FTI"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "fih__combination-therapie",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06026410",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Kura Oncology, Inc."
+      }
+    },
+    {
+      "event_id": "f861b1be284f8b44",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Rivaroxaban Sotorasib Interaction Study",
+      "url": "https://clinicaltrials.gov/study/NCT06314763",
+      "published_at": "2023-11-09",
+      "summary": "Venous thromboembolic Events (VTEs) are common in lung cancer patients with an incidence of \\>15%, requiring anticoagulant treatment or prophylaxis. Although direct acting oral anticoagulants (DOACs) are the agents of first choice due to ease and patient friendliness, these drugs are often avoided i...",
+      "company_names": [],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct06314763__completed--radboud-u",
+      "novelty_score": 0.232,
+      "success_score": 0.545,
+      "confidence": 0.7,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06314763",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "Radboud University Medical Center"
+      }
+    },
+    {
+      "event_id": "70d50340e96453d0",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study Evaluating FMC-376 in Participants With KRAS G12C Mutated Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06244771",
+      "published_at": "2024-02-12",
+      "summary": "The goal of this clinical trial is to evaluate FMC-376 in participants with advanced solid tumors with KRAS G12C mutations. This clinical trial will be conducted in 3 parts: Phase 1A (Dose Escalation), Phase 1B (Dose Expansion), and Phase 2 (Cohort Expansion). Multiple dose levels in participants wi...",
+      "company_names": [
+        "Frontier Medicines Corporation"
+      ],
+      "compound_names": [
+        "FMC-376"
+      ],
+      "targets": [
+        "FMC",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 1A",
+      "modality": null,
+      "program_id": "fmc__cohort-expansion",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06244771",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Frontier Medicines Corporation"
+      }
+    },
+    {
+      "event_id": "13424d0306336859",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "First-in-Human Study of JNJ-74699157 in Participants With Tumors Harboring the KRAS G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT04006301",
+      "published_at": "2019-07-26",
+      "summary": "The purpose of this study is to determine the maximum tolerated dose (MTD) and recommended Phase 2 dose (RP2D) of JNJ-74699157 in participants with advanced solid tumors harboring a kirsten rat sarcoma virus homolog (KRAS) glycine-to-cysteine (G12C) mutation (Part 1: Dose escalation) and to determin...",
+      "company_names": [
+        "COMPLETED  Janssen Research & Development",
+        "Janssen Research & Development, LLC",
+        "the KRAS G12C Mutation"
+      ],
+      "compound_names": [],
+      "targets": [
+        "JNJ",
+        "KRAS",
+        "KRAS G12C",
+        "LLC",
+        "MTD"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 2",
+      "modality": null,
+      "program_id": "jnj__completed--janssen-r",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT04006301",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "Janssen Research & Development, LLC"
+      }
+    },
+    {
+      "event_id": "0aad70b4c52f193a",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Immunotherapy Biomarkers to Predict First-line PD(L)1-based Immunotherapy Response and Selection of Second-line Treatment in Stage IIIB-IV Non-small Cell Lung Cancer, IMMUNO-BIOMAP Trial",
+      "url": "https://clinicaltrials.gov/study/NCT07288034",
+      "published_at": "2026-09-21",
+      "summary": "This phase II trial tests the impact of biomarkers in predicting initial treatment (first-line) PD1 or PD-L1 (PD\\[L\\]-1)-based immunotherapy response and in selecting second-line treatment in patients with stage IIIB-IV non-small cell lung cancer (NSCLC). Response and survival rates in advanced stag...",
+      "company_names": [
+        "Immunotherapy Response and Selection"
+      ],
+      "compound_names": [],
+      "targets": [
+        "BIOMAP",
+        "IIIB",
+        "IMMUNO",
+        "PD-L1",
+        "PD1"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": "Phase Ii",
+      "modality": null,
+      "program_id": "biomap__cell-lung-cancer",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT07288034",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "",
+        "sponsor": "City of Hope Medical Center"
+      }
+    },
+    {
+      "event_id": "0fb95030c09dd0c1",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Efficacy and Safety of IBI351 in Combination With Chemotherapy in Advanced Non-squamous Non-small Cell Lung Cancer Subjects With KRAS G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT05504278",
+      "published_at": "2022-09-20",
+      "summary": "This Phase Ib/III study evaluates the efficacy and safety of IBI351 in combination with chemotherapy in advanced non-squamous NSCLC with KRAS G12C mutation....",
+      "company_names": [
+        "Innovent Biologics (Suzhou) Co. Ltd."
+      ],
+      "compound_names": [
+        "IBI351"
+      ],
+      "targets": [
+        "IBI351",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": "Phase Ib",
+      "modality": null,
+      "program_id": "ibi351__cell-lung-cancer-sub",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05504278",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Innovent Biologics (Suzhou) Co. Ltd."
+      }
+    },
+    {
+      "event_id": "163bcef5a4638561",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Combination Therapies With Adagrasib in Patients With Advanced NSCLC With KRAS G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT05609578",
+      "published_at": "2022-11-22",
+      "summary": "Study CA239-0010 is an open-label, Phase 2 clinical trial evaluating the clinical efficacy of adagrasib in combination with pembrolizumab and chemotherapy in the first-line setting for patients with advanced NSCLC with TPS \u2265 1%, TPS \\<50% and KRAS G12C mutation...",
+      "company_names": [
+        "Mirati Therapeutics Inc.",
+        "CA239-0010",
+        "TPS"
+      ],
+      "compound_names": [
+        "CA239",
+        "adagrasib",
+        "pembrolizumab"
+      ],
+      "targets": [
+        "CA239",
+        "KRAS",
+        "KRAS G12C",
+        "TPS"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": "Phase 2",
+      "modality": null,
+      "program_id": "ca239__ca239-0010",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05609578",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Mirati Therapeutics Inc."
+      }
+    },
+    {
+      "event_id": "91c0cddce3ed0e54",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Phase 1/2, Study Evaluating the Safety, Tolerability, PK, and Efficacy of Sotorasib (AMG 510) in Subjects With Solid Tumors With a Specific KRAS Mutation (CodeBreaK 100)",
+      "url": "https://clinicaltrials.gov/study/NCT03600883",
+      "published_at": "2018-08-27",
+      "summary": "Evaluate the safety and tolerability of sotorasib in adult subjects with KRAS p.G12C mutant advanced solid tumors.\n\nEstimate the maximum tolerated dose (MTD) and/or a recommended phase 2 dose (RP2D) in adult subjects with KRAS p.G12C mutant advanced solid tumors....",
+      "company_names": [
+        "KRAS p.G12C",
+        "Amgen"
+      ],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "AMG",
+        "KRAS",
+        "MTD"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 1/2",
+      "modality": null,
+      "program_id": "amg__amgen",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT03600883",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Amgen"
+      }
+    },
+    {
+      "event_id": "a66596d48b8c3c55",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of Sotorasib in People With Brain Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06807619",
+      "published_at": "2025-01-29",
+      "summary": "The researchers are doing this study to find out how effective sotorasib is at getting into KRAS G12C+ brain tumors. The researchers will also find out whether sotorasib is a safe and effective treatment for people undergoing surgical resection of KRAS G12C+ metastatic brain tumors, and do tests tha...",
+      "company_names": [
+        "Memorial Sloan Kettering"
+      ],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__memorial-sloan-kette",
+      "novelty_score": 0.292,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06807619",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Memorial Sloan Kettering Cancer Center"
+      }
+    },
+    {
+      "event_id": "142bbb93cf435821",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study to Evaluate the Safety, Pharmacokinetics, and Activity of GDC-6036 Alone or in Combination in Participants With Advanced or Metastatic Solid Tumors With a KRAS G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT04449874",
+      "published_at": "2020-07-29",
+      "summary": "This is a Phase I dose-escalation and dose-expansion study that will evaluate the safety, pharmacokinetics (PK), and preliminary activity of GDC-6036 in patients with advanced or metastatic solid tumors with a KRAS G12C mutation....",
+      "company_names": [
+        "Genentech, Inc.",
+        "GDC-6036"
+      ],
+      "compound_names": [
+        "GDC-6036"
+      ],
+      "targets": [
+        "GDC",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase I",
+      "modality": null,
+      "program_id": "gdc__combination-in-parti",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT04449874",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Genentech, Inc."
+      }
+    },
+    {
+      "event_id": "ed06fee398bcbbb7",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Testing of DNA Extracted From Tumor Tissue Biopsy Samples Using Therascreen KRAS RGQ PCR Kit",
+      "url": "https://clinicaltrials.gov/study/NCT05360225",
+      "published_at": "2020-04-02",
+      "summary": "A Non-interventional Biomarker Study for the testing of DNA extracted from tumour tissue biopsy samples, using the therascreen\u00ae KRAS RGQ PCR Kit, from patients with Non-Small Cell Lung Cancer, screened in Clinical Study (Protocol No. 20190294)....",
+      "company_names": [
+        "QIAGEN Gaithersburg, Inc"
+      ],
+      "compound_names": [],
+      "targets": [
+        "DNA",
+        "KRAS",
+        "PCR",
+        "QIAGEN",
+        "RGQ"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "dna__biomarker-study",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT05360225",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "QIAGEN Gaithersburg, Inc"
+      }
+    },
+    {
+      "event_id": "61a3a2e215c93636",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of LY3537982 in Chinese Participants With Advanced Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06235983",
+      "published_at": "2024-02-29",
+      "summary": "This is an open-label, single-arm, multicenter, Phase 1 study of LY3537982 as monotherapy in Chinese participants with KRAS G12C-mutant advanced solid tumors. The main purpose of this study is to determine how much of LY3537982 gets into the bloodstream and how long it takes the body to eliminate it...",
+      "company_names": [
+        "NCT06235983 ACTIVE_NOT_RECRUITING  Eli Lilly and Company"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 1",
+      "modality": null,
+      "program_id": "kras__eli-lilly",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT06235983",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Eli Lilly and Company"
+      }
+    },
+    {
+      "event_id": "7b9ae0ee07074ff4",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of IBI351 in Combination With Cetuximab in Subjects With KRAS G12C Mutated Metastatic Colorectal Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05497336",
+      "published_at": "2022-08-18",
+      "summary": "Phase 1b consists of combined dose escalation phase and dose expansion phase. Phase 3 study will compare efficacy and safety of IBI351 combined with cetuximab versus chemotherapy in treatment of KRAS G12C-mutated metastatic colorectal cancer...",
+      "company_names": [
+        "Innovent Biologics (Suzhou) Co. Ltd."
+      ],
+      "compound_names": [
+        "IBI351",
+        "cetuximab"
+      ],
+      "targets": [
+        "IBI351",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": "Phase 1B",
+      "modality": null,
+      "program_id": "ibi351__innovent-biologics",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05497336",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "Innovent Biologics (Suzhou) Co. Ltd."
+      }
+    },
+    {
+      "event_id": "8cfef09b36a9d544",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Clinical Study Testing DNA Extracted From Tumour Tissue Biopsy Samples, Using the Therascreen\u00ae KRAS RGQ PCR Kit",
+      "url": "https://clinicaltrials.gov/study/NCT05347797",
+      "published_at": "2020-03-13",
+      "summary": "An interventional, prospective study. It is estimated that up to 800 patient tissue samples (from approximately 650 patients enrolled at approximately 300 clinical trial sites), will be obtained as part of enrolment into Phase 3 of Clinical Study (Protocol No. 20190009), for testing using the theras...",
+      "company_names": [
+        "QIAGEN Gaithersburg, Inc"
+      ],
+      "compound_names": [],
+      "targets": [
+        "DNA",
+        "KRAS",
+        "PCR",
+        "QIAGEN",
+        "RGQ"
+      ],
+      "indications": [],
+      "trial_phase": "Phase 3",
+      "modality": null,
+      "program_id": "dna__phase-3-of-clinical-",
+      "novelty_score": 0.172,
+      "success_score": 0.495,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT05347797",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "QIAGEN Gaithersburg, Inc"
+      }
+    },
+    {
+      "event_id": "65ef8e6b14a26bcb",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "KEYMAKER-U01 Substudy 01J: A Study of Pembrolizumab Plus MK-1084 in Participants With Non-Small Cell Lung Cancer (NSCLC) With Kirsten Rat Sarcoma Viral Oncogene Homolog (KRAS) G12C Mutations (MK-3475-01J/KEYMAKER-U01J)",
+      "url": "https://clinicaltrials.gov/study/NCT07252739",
+      "published_at": "2025-12-19",
+      "summary": "Researchers want to learn if using a study medicine called MK-1084 can help treat NSCLC. MK-1084 is a type of treatment called targeted therapy for the Kirsten rat sarcoma viral oncogene homolog (KRAS) G12C gene change. The goal of this study is to learn about the safety of MK-1084 and to learn how ...",
+      "company_names": [
+        "Merck Sharp & Dohme LLC",
+        "KEYMAKER-U01 Substudy",
+        "Kirsten"
+      ],
+      "compound_names": [
+        "MK-1084",
+        "MK-3475",
+        "pembrolizumab"
+      ],
+      "targets": [
+        "KRAS",
+        "LLC"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__keymaker-u01-substud",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07252739",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Merck Sharp & Dohme LLC"
+      }
+    },
+    {
+      "event_id": "cc93b38649c40af5",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "RW Efficacy of Sotorasib in KRAS G12C-mutated Metastatic NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT05273047",
+      "published_at": "2022-03-01",
+      "summary": "The purpose of the IFCT2102 Lung KG12Ci study is to closely monitor cohort ATU applications in order to collect retrospectively, as soon as possible after inclusion and under real-life conditions, the efficacy data on sotorasib (AMG 510) as well as the demographic and molecular characteristics of pa...",
+      "company_names": [
+        "Intergroupe Francophone de Cancerologie Thoracique"
+      ],
+      "compound_names": [
+        "IFCT2102",
+        "sotorasib"
+      ],
+      "targets": [
+        "AMG",
+        "ATU",
+        "IFCT2102",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "amg__intergroupe-francoph",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05273047",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "Intergroupe Francophone de Cancerologie Thoracique"
+      }
+    },
+    {
+      "event_id": "c450f36a2edc084c",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Phase Ib Trial of the KRAS G12C Inhibitor Adagrasib (MRTX849) in Combination With the PARP Inhibitor Olaparib in Patients With KRAS G12C Mutated Advanced Solid Tumors, With a Focus on Gynecological, Breast, Pancreatic and KEAP1 Mutated Non-small Cell Lung Cancers",
+      "url": "https://clinicaltrials.gov/study/NCT06130254",
+      "published_at": "2024-01-30",
+      "summary": "Evaluate safety and tolerability, while establishing the recommended dose of the investigational drug combination of adagrasib and olaparib that can be given to participants with advanced solid tumor(s) with a KRAS G12C and/or KEAP1 mutation....",
+      "company_names": [
+        "KEAP1 Mutated Non-",
+        "Pancreatic",
+        "Breast"
+      ],
+      "compound_names": [
+        "MRTX849",
+        "adagrasib",
+        "olaparib"
+      ],
+      "targets": [
+        "KEAP1",
+        "KRAS",
+        "KRAS G12C",
+        "MRTX849",
+        "PARP"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer",
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase Ib",
+      "modality": null,
+      "program_id": "keap1__breast",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06130254",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "M.D. Anderson Cancer Center"
+      }
+    },
+    {
+      "event_id": "dda6c67eae41fb47",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study to Evaluate D-1553 in Combination Therapy in Non-Small Cell Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05492045",
+      "published_at": "2022-09-13",
+      "summary": "This is a Phase 1b/2 Study to Evaluate the Safety, Tolerability, Pharmacokinetics and Efficacy of D-1553 Combination Therapy in Subjects with KRAS G12C-mutated Locally Advanced or Metastatic Non-Small Cell Lung Cancer....",
+      "company_names": [
+        "InventisBio Co., Ltd"
+      ],
+      "compound_names": [
+        "D-1553"
+      ],
+      "targets": [
+        "D-1553",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": "Phase 1B",
+      "modality": null,
+      "program_id": "d-1553__efficacy-of-d-1553-c",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05492045",
+        "status": "TERMINATED",
+        "phase": "",
+        "sponsor": "InventisBio Co., Ltd"
+      }
+    },
+    {
+      "event_id": "1c13cfe3dd97904f",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study of Olomorasib (LY3537982) in Combination With Standard of Care in Participants With Resected or Unresectable KRAS G12C-mutant Non-Small Cell Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06890598",
+      "published_at": "2025-03-27",
+      "summary": "The main purpose of this study is to assess if olomorasib in combination with pembrolizumab is more effective than the pembrolizumab and placebo combination in part A in participants with resected KRAS G12C-mutant NSCLC and to assess if olomorasib in combination with durvalumab is more effective tha...",
+      "company_names": [
+        "Eli Lilly and Company"
+      ],
+      "compound_names": [
+        "durvalumab",
+        "olomorasib",
+        "pembrolizumab"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__combination-with-sta",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06890598",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Eli Lilly and Company"
+      }
+    },
+    {
+      "event_id": "e2bc5d072985e57f",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Adagrasib + SRS for Patients With Metastatic KRAS G12C-mutated NSCLC With Untreated Brain Metastases",
+      "url": "https://clinicaltrials.gov/study/NCT06248606",
+      "published_at": "2024-08-06",
+      "summary": "This is a single arm phase 2 trial is to evaluate the efficacy of SRS plus adagrasib for the treatment of brain metastases for patients with KRAS G12C-mutated non-small cell lung cancer (NSCLC). A total of 30 patients will be enrolled on this study....",
+      "company_names": [
+        "Ryan Gentzler, MD",
+        "SRS"
+      ],
+      "compound_names": [
+        "adagrasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "SRS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": "Phase 2",
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06248606",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Ryan Gentzler, MD"
+      }
+    },
+    {
+      "event_id": "fd545591ac381d4e",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study to Evaluate D-1553 in Subjects With Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05383898",
+      "published_at": "2021-03-16",
+      "summary": "This is a phase 1/2, open label study of D-1553 single agent treatment to assess the safety and tolerability, identify the MTD and RP2D, evaluate the PK properties and antitumor activities in subjects with advanced or metastatic NSCLC with KRasG12C mutation...",
+      "company_names": [
+        "NCT05383898 COMPLETED  InventisBio Co., Ltd",
+        "MTD"
+      ],
+      "compound_names": [
+        "D-1553"
+      ],
+      "targets": [
+        "D-1553",
+        "MTD"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": "Phase 1/2",
+      "modality": null,
+      "program_id": "d-1553__inventisbio-co.,-ltd",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05383898",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "InventisBio Co., Ltd"
+      }
+    },
+    {
+      "event_id": "8ccbb4e6abccc65d",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of JAB-21822 in Adult Patients With Advanced Solid Tumors Harboring KRAS p.G12C Mutation in China",
+      "url": "https://clinicaltrials.gov/study/NCT05009329",
+      "published_at": "2021-07-26",
+      "summary": "To assess safety, tolerability, PK, efficacy and determine recommended phase 2 dose (RP2D) of JAB-21822 (glecirasib) administered in adult participants with KRAS p.G12C-mutant advanced solid tumors....",
+      "company_names": [
+        "Allist Pharmaceuticals, Inc.",
+        "G12C Mutation"
+      ],
+      "compound_names": [
+        "JAB-21822",
+        "glecirasib"
+      ],
+      "targets": [
+        "JAB",
+        "KRAS"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 2",
+      "modality": null,
+      "program_id": "jab__allist-pharmaceutica",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05009329",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Allist Pharmaceuticals, Inc."
+      }
+    },
+    {
+      "event_id": "128a3e531786d2c5",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) \u226550% (MK-1084-004/KANDLELIT-004)",
+      "url": "https://clinicaltrials.gov/study/NCT06345729",
+      "published_at": "2024-05-24",
+      "summary": "This is a study evaluating the efficacy and safety of calderasib with pembrolizumab as first-line treatment in participants with locally advanced or metastatic non-small cell lung cancer (NSCLC) with identified Kirsten rat sarcoma viral oncogene homolog G12C (KRAS G12C) mutation and programmed cell ...",
+      "company_names": [
+        "NCT06345729 RECRUITING  Merck Sharp & Dohme",
+        "Merck Sharp & Dohme LLC",
+        "TPS"
+      ],
+      "compound_names": [
+        "MK-1084",
+        "MK-3475",
+        "calderasib",
+        "pembrolizumab"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "LLC",
+        "PD-L1",
+        "TPS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__cell-lung-cancer",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06345729",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Merck Sharp & Dohme LLC"
+      }
+    },
+    {
+      "event_id": "52b2d74ad5ca498d",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Phase 1/2 Study of Inlexisertib (DCC-3116) in Patients With RAS/MAPK Pathway Mutant Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT04892017",
+      "published_at": "2021-06-15",
+      "summary": "This is a Phase 1/2, multicenter, open label, first in human (FIH) study of inlexisertib as monotherapy, and in combination with trametinib, binimetinib, or sotorasib in patients with advanced or metastatic solid tumors with RAS/MAPK pathway mutation. The study consists of 2 parts, a dose-escalation...",
+      "company_names": [
+        "Deciphera Pharmaceuticals, LLC",
+        "Patients With RAS"
+      ],
+      "compound_names": [
+        "DCC-3116",
+        "binimetinib",
+        "sotorasib",
+        "trametinib"
+      ],
+      "targets": [
+        "DCC",
+        "FIH",
+        "LLC",
+        "MAPK",
+        "RAS"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 1/2",
+      "modality": null,
+      "program_id": "dcc__deciphera-pharmaceut",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT04892017",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Deciphera Pharmaceuticals, LLC"
+      }
+    },
+    {
+      "event_id": "ff545c0c35f10b7a",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study to Compare AMG 510 \"Proposed INN Sotorasib\" With Docetaxel in Non Small Cell Lung Cancer (NSCLC) (CodeBreak 200).",
+      "url": "https://clinicaltrials.gov/study/NCT04303780",
+      "published_at": "2020-06-04",
+      "summary": "A Phase 3 Study to Compare AMG 510 with Docetaxel in Non Small Cell Lung Cancer (NSCLC) subjects with KRAS p. G12c mutation...",
+      "company_names": [
+        "KRAS p. G12c",
+        "Docetaxel",
+        "Amgen"
+      ],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "AMG",
+        "INN",
+        "KRAS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": "Phase 3",
+      "modality": null,
+      "program_id": "amg__amgen",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT04303780",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Amgen"
+      }
+    },
+    {
+      "event_id": "b5f328c67f218693",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study Evaluating the Safety and Efficacy of Targeted Therapies in Subpopulations of Patients With Metastatic Colorectal Cancer (INTRINSIC)",
+      "url": "https://clinicaltrials.gov/study/NCT04929223",
+      "published_at": "2021-10-22",
+      "summary": "This open-label, exploratory study is designed to evaluate the safety and efficacy of targeted therapies or immunotherapy as single agents or combinations, in participants with metastatic colorectal cancer (mCRC) whose tumors are biomarker positive as per treatment arm-specific definition. Eligible ...",
+      "company_names": [
+        "Hoffmann-La Roche",
+        "INTRINSIC"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Colorectal Cancer",
+        "Crc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct04929223__hoffmann-la-roche",
+      "novelty_score": 0.172,
+      "success_score": 0.495,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT04929223",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Hoffmann-La Roche"
+      }
+    },
+    {
+      "event_id": "c60301fa23e79b8c",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study Evaluating the Efficacy and Safety of Divarasib and Pembrolizumab Versus Pembrolizumab and Pemetrexed and Carboplatin or Cisplatin in Participants With Previously Untreated, KRAS G12C-Mutated, Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT06793215",
+      "published_at": "2025-10-24",
+      "summary": "The purpose of this study is to evaluate the efficacy and safety of divarasib and pembrolizumab compared with pembrolizumab and pemetrexed and carboplatin or cisplatin, for the first-line treatment of adult participants with KRAS G12C-mutated, advanced or metastatic non squamous non-small cell lung ...",
+      "company_names": [
+        "Hoffmann-La Roche",
+        "KRAS G12C-Mutated",
+        "Carboplatin",
+        "Pemetrexed"
+      ],
+      "compound_names": [
+        "divarasib",
+        "pembrolizumab"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__carboplatin",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06793215",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Hoffmann-La Roche"
+      }
+    },
+    {
+      "event_id": "ccea1737b4b5c89d",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Phase 1 Study of MRTX0902 in Solid Tumors With Mutations in the KRAS MAPK Pathway",
+      "url": "https://clinicaltrials.gov/study/NCT05578092",
+      "published_at": "2022-12-02",
+      "summary": "This is a Phase 1, open-label, multicenter, study evaluating the safety, tolerability, PK, PD, and anti-tumor activity of MRTX0902 alone and in combination with MRTX849 (adagrasib) in patients with advanced solid tumor malignancy harboring mutations in the KRAS-MAPK pathways....",
+      "company_names": [
+        "Mirati Therapeutics Inc."
+      ],
+      "compound_names": [
+        "MRTX0902",
+        "MRTX849",
+        "adagrasib"
+      ],
+      "targets": [
+        "KRAS",
+        "MAPK",
+        "MRTX0902",
+        "MRTX849"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 1",
+      "modality": null,
+      "program_id": "kras__mirati",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05578092",
+        "status": "TERMINATED",
+        "phase": "",
+        "sponsor": "Mirati Therapeutics Inc."
+      }
+    },
+    {
+      "event_id": "46d84eaed7807d4a",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of Calderasib (MK-1084) in KRAS Mutant Advanced Solid Tumors (MK-1084-001)",
+      "url": "https://clinicaltrials.gov/study/NCT05067283",
+      "published_at": "2021-12-17",
+      "summary": "This is a study evaluating the safety, pharmacokinetics, and efficacy of calderasib alone, and calderasib plus other combination therapies in participants with advanced solid tumors with identified kirsten rat sarcoma viral oncogene homolog G12C (KRAS G12C) mutation....",
+      "company_names": [
+        "Merck Sharp & Dohme LLC"
+      ],
+      "compound_names": [
+        "MK-1084",
+        "calderasib"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "LLC"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05067283",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Merck Sharp & Dohme LLC"
+      }
+    },
+    {
+      "event_id": "3ad15f6e791b5ee0",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study of JDQ443 in Comparison With Docetaxel in Participants With Locally Advanced or Metastatic KRAS G12C Mutant Non-small Cell Lung Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05132075",
+      "published_at": "2022-06-15",
+      "summary": "This is a phase III randomized open label study designed to compare JDQ443 as monotherapy to docetaxel in participants with advanced non-small cell lung cancer (NSCLC) harboring a KRAS G12C mutation who have been previously treated with a platinum-based chemotherapy and immune checkpoint inhibitor t...",
+      "company_names": [
+        "Comparison With Docetaxel",
+        "Novartis Pharmaceuticals"
+      ],
+      "compound_names": [
+        "JDQ443"
+      ],
+      "targets": [
+        "JDQ443",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Nsclc",
+        "Sclc",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": "Phase Iii",
+      "modality": null,
+      "program_id": "iii__cell-lung-cancer",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05132075",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Novartis Pharmaceuticals"
+      }
+    },
+    {
+      "event_id": "270ae95cca620ee8",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Phase II Study of Neoadjuvant Sotorasib in Combination With Cisplatin or Carboplatin and Pemetrexed for Surgically Resectable Stage IIA-IIIB Non-Squamous Non-Small Cell Lung Cancer With a KRAS p.G12C Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT05118854",
+      "published_at": "2022-03-30",
+      "summary": "This is a phase II, single-arm, open-label study evaluating the efficacy, safety and tolerability of neoadjuvant sotorasib in combination with cisplatin (or carboplatin) and pemetrexed chemotherapy for patients with surgically resectable stage IIA - IIIB (T3-T4/N2) (based on AJCC 8th edition), non-s...",
+      "company_names": [
+        "T3-T4/N2"
+      ],
+      "compound_names": [
+        "sotorasib"
+      ],
+      "targets": [
+        "AJCC",
+        "IIIB",
+        "KRAS"
+      ],
+      "indications": [
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": "Phase Ii",
+      "modality": null,
+      "program_id": "ajcc__combination-with-cis",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05118854",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "M.D. Anderson Cancer Center"
+      }
+    },
+    {
+      "event_id": "35b85ca5e3136720",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Dosing regimens for KRAS G12C inhibitors",
+      "url": "https://patents.google.com/patent/JP7496917B2/en",
+      "published_at": "2023-06-30",
+      "summary": "or a pharmaceutically acceptable salt thereof, wherein the compound or a pharmaceutically acceptable salt thereof is administered to a patient in need of treatment at a dose of 50 mg to 200 mg twice daily , and is used in the treatment of KRAS G12C mutant progressive NSCLC by administration \u2026",
+      "company_names": [
+        "\u30a4\u30fc\u30e9\u30a4 \u30ea\u30ea\u30fc \u30a2\u30f3\u30c9 \u30ab\u30f3\u30d1\u30cb\u30fc"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__jp7496917b2-\u30a4\u30fc\u30e9\u30a4-\u30ea\u30ea\u30fc",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "JP7496917B2",
+        "assignee": "\u30a4\u30fc\u30e9\u30a4 \u30ea\u30ea\u30fc \u30a2\u30f3\u30c9 \u30ab\u30f3\u30d1\u30cb\u30fc",
+        "grant_date": "2024-06-07",
+        "priority_date": "2022-06-30"
+      }
+    },
+    {
+      "event_id": "8aaf4735e824ce33",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Pharmaceutical combinations comprising a kras g12c inhibitor and uses thereof \u2026",
+      "url": "https://patents.google.com/patent/US20240366567A1/en",
+      "published_at": "2022-06-23",
+      "summary": "claim 46 , wherein the subject to be treated is selected from: a patient suffering from a KRAS G12C mutant solid tumor, optionally wherein the patient has received and failed standard of care therapy or is intolerant or ineligible to approved therapies; a patient suffering from KRAS G12C mutant non- \u2026",
+      "company_names": [
+        "Novartis Ag"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Solid Tumor"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US20240366567A1",
+        "assignee": "Novartis Ag",
+        "grant_date": "",
+        "priority_date": "2021-06-23"
+      }
+    },
+    {
+      "event_id": "7f4eb98782d38c7a",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Pharmaceutical combinations comprising a kras g12c inhibitor and uses of a kras \u2026",
+      "url": "https://patents.google.com/patent/WO2022135346A1/en",
+      "published_at": "2021-12-20",
+      "summary": "- a patient suffering from KRAS G12C mutated NSCLC (e.g., advanced (metastatic or unresectable) KRAS G12C mutated NSCLC) , optionally wherein the patient who has previously been treated with a KRAS G12C inhibitor (e.g. sotorasib, adagrasib, GDC6036 or D-1553) ; -. a patient suffering from KRAS G12C \u2026",
+      "company_names": [
+        "Novartis Ag"
+      ],
+      "compound_names": [
+        "D-1553",
+        "GDC6036",
+        "adagrasib",
+        "sotorasib"
+      ],
+      "targets": [
+        "D-1553",
+        "GDC6036",
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "d-1553__kras-g12c",
+      "novelty_score": 0.352,
+      "success_score": 0.565,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "WO2022135346A1",
+        "assignee": "Novartis Ag",
+        "grant_date": "",
+        "priority_date": "2020-12-22"
+      }
+    },
+    {
+      "event_id": "9f72cc5197bc0408",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Combination therapy including a kras g12c inhibitor and one or more additional \u2026",
+      "url": "https://patents.google.com/patent/US20240245686A1/en",
+      "published_at": "2023-12-19",
+      "summary": "1 . A method of treating cancer mediated by a KRAS G12C mutation in a subject in need thereof, the method comprising administering to the subject a therapeutically effective amount of (1M)-6-fluoro-7-(2-fluoro-6-hydroxyphenyl)-1-(4-methyl-2-(2-propanyl)-3-pyridinyl)-4-((2S)-2-methyl-4-(2-propenoyl) \u2026",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__amgen",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US20240245686A1",
+        "assignee": "Amgen Inc.",
+        "grant_date": "",
+        "priority_date": "2018-11-19"
+      }
+    },
+    {
+      "event_id": "35867adcf9d4e546",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRas G12C inhibitors",
+      "url": "https://patents.google.com/patent/US10968214B2/en",
+      "published_at": "2019-10-08",
+      "summary": "wherein the pharmaceutically acceptable salt is a mesylate salt. 17. The method according to claim 15 wherein the cancer is non-small cell lung cancer, wherein one or more cells express KRas G12C mutant protein. 18. The method according to claim 15 wherein the cancer is colorectal cancer wherein \u2026",
+      "company_names": [
+        "Eli Lilly And Company"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Colorectal Cancer",
+        "Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__eli-lilly",
+      "novelty_score": 0.286,
+      "success_score": 0.562,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10968214B2",
+        "assignee": "Eli Lilly And Company",
+        "grant_date": "2021-04-06",
+        "priority_date": "2018-10-15"
+      }
+    },
+    {
+      "event_id": "480634ecec17fe0d",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRas G12C inhibitors",
+      "url": "https://patents.google.com/patent/US11932633B2/en",
+      "published_at": "2019-05-06",
+      "summary": "The present invention relates to compounds that inhibit KRas G12C. In particular, the present invention relates to compounds that irreversibly inhibit the activity of KRas G12C, pharmaceutical compositions comprising the compounds and methods of use therefor.",
+      "company_names": [
+        "Mirati Therapeutics, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US11932633B2",
+        "assignee": "Mirati Therapeutics, Inc.",
+        "grant_date": "2024-03-19",
+        "priority_date": "2018-05-07"
+      }
+    },
+    {
+      "event_id": "23a0e92bdc84064d",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRas G12C inhibitors",
+      "url": "https://patents.google.com/patent/AU2024202573B2/en",
+      "published_at": "2024-04-18",
+      "summary": "-1- 18 Apr 2024 KRAS G12C KRAS G12C INHIBITORS INHIBITORS The present The present invention invention relates relates to to novel novel tricyclic tricyclicheterocyclic heterocycliccompounds and compounds and pharmaceutically acceptable pharmaceutically acceptablesalts thereof, pharmaceutical salts \u2026",
+      "company_names": [
+        "Eli Lilly And Company"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__eli-lilly",
+      "novelty_score": 0.232,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2024202573B2",
+        "assignee": "Eli Lilly And Company",
+        "grant_date": "2026-02-12",
+        "priority_date": "2019-12-11"
+      }
+    },
+    {
+      "event_id": "eb19f39b92e47d66",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Kras g12c inhibitors",
+      "url": "https://patents.google.com/patent/EP3844151B1/en",
+      "published_at": "2019-08-29",
+      "summary": "A compound of Formula (I), Formula I-A or Formula I-B, or a pharmaceutically acceptable salt thereof according to any one of claims 1-8, alone or combined with a pharmaceutically acceptable carrier, excipient or diluents for use in the treatment of a KRas G12C-associated cancer comprising \u2026",
+      "company_names": [
+        "Mirati Therapeutics, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__ep3844151b1-mirati-t",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "EP3844151B1",
+        "assignee": "Mirati Therapeutics, Inc.",
+        "grant_date": "2023-08-23",
+        "priority_date": "2018-08-31"
+      }
+    },
+    {
+      "event_id": "b15ad4632a92ea1c",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRas G12C inhibitors",
+      "url": "https://patents.google.com/patent/US10647715B2/en",
+      "published_at": "2019-05-14",
+      "summary": "9. A method for treating a cancer in a patient in need thereof, the method comprising (a) determining that the cancer is associated with a KRas G12C mutation; and (b) administering to the patient having a KRAS G12C-associated cancer a therapeutically effective amount of a compound according to",
+      "company_names": [
+        "Mirati Therapeutics, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10647715B2",
+        "assignee": "Mirati Therapeutics, Inc.",
+        "grant_date": "2020-05-12",
+        "priority_date": "2017-11-15"
+      }
+    },
+    {
+      "event_id": "10e35c56e8aa63a3",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRas G12C inhibitors",
+      "url": "https://patents.google.com/patent/US11548888B2/en",
+      "published_at": "2020-06-30",
+      "summary": "The present invention relates to compounds that inhibit KRas G12C. In particular, the present invention relates to compounds that irreversibly inhibit the activity of KRas G12C, pharmaceutical compositions comprising the compounds and methods of use therefor.",
+      "company_names": [
+        "Mirati Therapeutics, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US11548888B2",
+        "assignee": "Mirati Therapeutics, Inc.",
+        "grant_date": "2023-01-10",
+        "priority_date": "2019-01-10"
+      }
+    },
+    {
+      "event_id": "9d5e5225dcae2379",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRas G12C inhibitors",
+      "url": "https://patents.google.com/patent/US10633381B2/en",
+      "published_at": "2018-10-29",
+      "summary": "The present invention relates to compounds that inhibit KRas G12C. In particular, the present invention relates to compounds that irreversibly inhibit the activity of KRas G12C, pharmaceutical compositions comprising the compounds and methods of use therefor.",
+      "company_names": [
+        "Mirati Therapeutics, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10633381B2",
+        "assignee": "Mirati Therapeutics, Inc.",
+        "grant_date": "2020-04-28",
+        "priority_date": "2016-05-18"
+      }
+    },
+    {
+      "event_id": "2bda1c9c5f213af2",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Small molecule inhibitors of kras g12c mutant",
+      "url": "https://patents.google.com/patent/EP4347606A1/en",
+      "published_at": "2022-05-27",
+      "summary": "SMALL MOLECULE INHIBITORS OF KRAS G12C MUTANT CROSS REFERENCE TO RELATED APPLICATION [0001] The present application claims the benefit of U.S. Provisional Application No. 63/194,799, filed May 28, 2021, the entirety of which is incorporated by reference herein. FIELD OF THE INVENTION [0002] The \u2026",
+      "company_names": [
+        "U.S. Provisional Application No.",
+        "Merck Sharp &amp; Dohme LLC"
+      ],
+      "compound_names": [],
+      "targets": [
+        "CROSS",
+        "FIELD",
+        "KRAS",
+        "KRAS G12C",
+        "LLC",
+        "MUTANT",
+        "SMALL"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "cross__dohme-llc",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "EP4347606A1",
+        "assignee": "Merck Sharp &amp; Dohme LLC",
+        "grant_date": "",
+        "priority_date": "2021-05-28"
+      }
+    },
+    {
+      "event_id": "440c5d3f865c718b",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Pharmaceutical combinations comprising a kras g12c inhibitor and uses of a kras \u2026",
+      "url": "https://patents.google.com/patent/WO2022133731A1/en",
+      "published_at": "2020-12-22",
+      "summary": "It relates to a pharmaceutical combination comprising a KRAS G12C inhibitor and one or more therapeutically active agents selected from TNO155 and a PD-1 inhibitor; pharmaceutical compositions comprising the same; and methods of using such combinations and compositions in the treatment or \u2026",
+      "company_names": [
+        "Novartis Ag"
+      ],
+      "compound_names": [
+        "TNO155"
+      ],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "PD-1",
+        "TNO155"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.272,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "WO2022133731A1",
+        "assignee": "Novartis Ag",
+        "grant_date": "",
+        "priority_date": "2020-12-22"
+      }
+    },
+    {
+      "event_id": "617a0f27b4d004c8",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C mutant protein inhibitor",
+      "url": "https://patents.google.com/patent/CN113683616B/en",
+      "published_at": "2021-05-18",
+      "summary": "7. Use of the compound of any one of claims 1 to 5 or a pharmaceutically acceptable salt thereof, or the pharmaceutical composition of claim 6, in the preparation of a medicament for treating tumors associated with KRAS G12C mutations. 8. The use according to claim 7, wherein the KRAS G12C mutation \u2026",
+      "company_names": [
+        "\u5e7f\u5dde\u767e\u9706\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN113683616B",
+        "assignee": "\u5e7f\u5dde\u767e\u9706\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "grant_date": "2025-12-30",
+        "priority_date": "2020-05-18"
+      }
+    },
+    {
+      "event_id": "e78b9fb7fada7001",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10875842B2/en",
+      "published_at": "2016-09-27",
+      "summary": "claim 13 to a subject having the cancer. 15. A method for modulating activity of a KRAS G12C, HRAS G12C or NRAS G12C mutant protein, the method comprising reacting the KRAS G12C, HRAS G12C or NRAS G12C mutant protein with the compound of claim 1 . 16. A method for inhibiting proliferation of a cell \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "the KRAS G12C",
+        "a KRAS G12C",
+        "NRAS G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HRAS",
+        "HRAS G12C",
+        "KRAS",
+        "KRAS G12C",
+        "NRAS",
+        "NRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10875842B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2020-12-29",
+        "priority_date": "2015-09-28"
+      }
+    },
+    {
+      "event_id": "ea44032ec3b8a274",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Conjugates comprising covalent binders for targeting intracellular kras g12c \u2026",
+      "url": "https://patents.google.com/patent/US20240252694A1/en",
+      "published_at": "2024-02-02",
+      "summary": "\u2026 bond with a cysteine residue (such as G12C) in the mutated KRAS protein. Further provided herein are methods of treating and diagnosing cancer by administering the described radiolabeled compounds, conjugates, and compositions to a subject, thereby forming the covalently modified KRAS G12C protein.",
+      "company_names": [
+        "Rayzebio, Inc.",
+        "G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US20240252694A1",
+        "assignee": "Rayzebio, Inc.",
+        "grant_date": "",
+        "priority_date": "2021-08-06"
+      }
+    },
+    {
+      "event_id": "e5b60a801edc624c",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Dosing regimen of kras g12c inhibitor",
+      "url": "https://patents.google.com/patent/US20240082251A1/en",
+      "published_at": "2023-11-06",
+      "summary": "Provided herein are methods of administering a KRAS G12C inhibitor to a cancer subject.",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__amgen",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US20240082251A1",
+        "assignee": "Amgen Inc.",
+        "grant_date": "",
+        "priority_date": "2019-12-16"
+      }
+    },
+    {
+      "event_id": "1671577ea485e777",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Novel kras g12c protein inhibitor, preparation method therefor, and use thereof",
+      "url": "https://patents.google.com/patent/US20230257374A1/en",
+      "published_at": "2020-10-09",
+      "summary": "The present invention belongs to the field of medicinal chemistry, and relates to a novel KRAS G12C protein inhibitor, a preparation method and use thereof. In particular, the present invention provides a compound of formula I, which can be used as a high-efficiency KRAS G12C protein inhibitor and \u2026",
+      "company_names": [
+        "Innovent Biologics (Suzhou) Co., Ltd."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__innovent-biologics-(",
+      "novelty_score": 0.232,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US20230257374A1",
+        "assignee": "Innovent Biologics (Suzhou) Co., Ltd.",
+        "grant_date": "",
+        "priority_date": "2019-10-10"
+      }
+    },
+    {
+      "event_id": "c2eccd603ca11ad6",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10882847B2/en",
+      "published_at": "2016-09-27",
+      "summary": "Compounds having activity as inhibitors of G12C mutant KRAS protein are provided. The compounds have the following structure (I): or a pharmaceutically acceptable salt, tautomer, stereoisomer or prodrug thereof, wherein R 1 , R 3a , R 3b , R 4a , R 4b , G 1 , G 2 , G 2 , G 3 , G 4 , m 1 , m 2 , m 3 , m 4 , L 1 , L 2 and E are \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10882847B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2021-01-05",
+        "priority_date": "2015-09-28"
+      }
+    },
+    {
+      "event_id": "ed7a777ab9e2956d",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10689356B2/en",
+      "published_at": "2016-09-28",
+      "summary": "claim 9 to a subject in need thereof. 11. A method for regulating activity of a KRAS, HRAS or NRAS G12C mutant protein, the method comprising reacting the KRAS G12C mutant protein with the compound of claim 1 . 12. A method for inhibiting proliferation of a cell population, the method comprising \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "NRAS G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HRAS",
+        "KRAS",
+        "KRAS G12C",
+        "NRAS",
+        "NRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10689356B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2020-06-23",
+        "priority_date": "2015-09-28"
+      }
+    },
+    {
+      "event_id": "3c15c6d0d2f9b96e",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Pyridopyrimidine KRAS G12C mutant protein inhibitors",
+      "url": "https://patents.google.com/patent/CN112876471B/en",
+      "published_at": "2021-01-07",
+      "summary": "The invention belongs to the technical field of medicine, and the specific content of the invention relates to pyridopyrimidine KRAS G12C mutant protein inhibitors represented by general formula (I), pharmaceutically acceptable salts thereof, stereoisomers thereof, and deuterated substances thereof \u2026",
+      "company_names": [
+        "\u5e7f\u5dde\u767e\u9706\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN112876471B",
+        "assignee": "\u5e7f\u5dde\u767e\u9706\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "grant_date": "2022-12-23",
+        "priority_date": "2020-01-07"
+      }
+    },
+    {
+      "event_id": "ffc2478e8184fad0",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10975071B2/en",
+      "published_at": "2016-09-28",
+      "summary": "claim 1 . 19. A method for inhibiting tumor metastasis, the method comprising administering an effective amount of the pharmaceutical composition of claim 16 to a subject in need thereof, wherein the tumor comprises a G12C KRAS, HRAS or NRAS mutation. 20. The method of claim 17 , wherein the cancer \u2026",
+      "company_names": [
+        "Araxes Pharma Llc"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HRAS",
+        "KRAS",
+        "KRAS G12C",
+        "NRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10975071B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2021-04-13",
+        "priority_date": "2015-09-28"
+      }
+    },
+    {
+      "event_id": "7b47c3d96b284fda",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C",
+      "url": "https://patents.google.com/patent/CN106488910B/en",
+      "published_at": "2014-10-10",
+      "summary": "32. Use of the pharmaceutical composition of any one of claims 29-31 in the manufacture of a medicament for the treatment of cancer. 33. The use of claim 32, wherein the cancer is mediated by a KRAS G12C, HRAS G12C or NRAS G12C mutation. 34. The use of claim 32, wherein the cancer is hematological \u2026",
+      "company_names": [
+        "a KRAS G12C",
+        "NRAS G12C",
+        "\u4e9a\u745e\u514b\u897f\u65af\u5236\u836f\u516c\u53f8"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HRAS",
+        "HRAS G12C",
+        "KRAS",
+        "KRAS G12C",
+        "NRAS",
+        "NRAS G12C"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hras__nras-g12c",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN106488910B",
+        "assignee": "\u4e9a\u745e\u514b\u897f\u65af\u5236\u836f\u516c\u53f8",
+        "grant_date": "2020-07-31",
+        "priority_date": "2013-10-10"
+      }
+    },
+    {
+      "event_id": "68259378de6079ee",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C and methods of using the same",
+      "url": "https://patents.google.com/patent/US11993597B2/en",
+      "published_at": "2022-03-10",
+      "summary": "Provided herein are KRAS G12C inhibitors, composition of the same, and methods of using the same. These inhibitors are useful for treating a number of disorders, including pancreatic, colorectal, and lung cancers.",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__amgen",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US11993597B2",
+        "assignee": "Amgen Inc.",
+        "grant_date": "2024-05-28",
+        "priority_date": "2017-09-08"
+      }
+    },
+    {
+      "event_id": "36814db166a14b28",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors and methods of using the same",
+      "url": "https://patents.google.com/patent/AU2021245150B2/en",
+      "published_at": "2021-10-06",
+      "summary": "1. A method of treating cancer in a subject in need thereof comprising administering to the subject a therapeutically effective amount of a compound, wherein the compound is 9 N ;N -N OH 0 -1 N or a pharmaceutically acceptable salt thereof and wherein the cancer is mediated by a KRAS G12C mutation.",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__au2021245150b2-amgen",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2021245150B2",
+        "assignee": "Amgen Inc.",
+        "grant_date": "2023-11-23",
+        "priority_date": "2017-05-22"
+      }
+    },
+    {
+      "event_id": "b6f90cda554c8235",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors for the treatment of cancer",
+      "url": "https://patents.google.com/patent/AU2019265822B2/en",
+      "published_at": "2019-05-09",
+      "summary": "Provided herein are KRAS G12C inhibitors of the general formula (I) and pharmaceutical compositions comprising the same. These inhibitors are useful for treating a number of disorders, including pancreatic, colorectal, and lung cancers.",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__au2019265822b2-amgen",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2019265822B2",
+        "assignee": "Amgen Inc.",
+        "grant_date": "2024-07-18",
+        "priority_date": "2018-05-10"
+      }
+    },
+    {
+      "event_id": "482255f1e6c3c106",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Small molecule inhibitors of kras g12c mutant",
+      "url": "https://patents.google.com/patent/EP4329750A1/en",
+      "published_at": "2022-04-27",
+      "summary": "SMALL MOLECULE INHIBITORS OF KRAS G12C MUTANT CROSS-REFERENCE TO RELATED APPLICATION [0001] The present application claims the benefit of U.S. Provisional Application No. 63/180,426, filed April 27, 2021, the entirety of which is incorporated by reference herein. BACKGROUND [0002] The present \u2026",
+      "company_names": [
+        "U.S. Provisional Application No",
+        "Merck Sharp &amp; Dohme LLC",
+        "BACKGROUND"
+      ],
+      "compound_names": [
+        "april"
+      ],
+      "targets": [
+        "CROSS",
+        "KRAS",
+        "KRAS G12C",
+        "LLC",
+        "MUTANT",
+        "SMALL"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "cross__background",
+      "novelty_score": 0.352,
+      "success_score": 0.565,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "EP4329750A1",
+        "assignee": "Merck Sharp &amp; Dohme LLC",
+        "grant_date": "",
+        "priority_date": "2021-04-27"
+      }
+    },
+    {
+      "event_id": "a92949ef49bf1f01",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10647703B2/en",
+      "published_at": "2016-09-27",
+      "summary": "Compounds having activity as inhibitors of G12C mutant KRAS protein are provided. The compounds have the following structure (I): or a pharmaceutically acceptable salt, tautomer, stereoisomer or prodrug thereof, wherein A, X, R3a, R3b, R4a, R4b, G1, G2, G3, G4, L1, L2, m1, m2, m3, m4, and E are as \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "G12C",
+        "R4a"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10647703B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2020-05-12",
+        "priority_date": "2015-09-28"
+      }
+    },
+    {
+      "event_id": "37aebaac9025ea1a",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10730867B2/en",
+      "published_at": "2016-09-27",
+      "summary": "Compounds having activity as inhibitors of G12C mutant KRAS protein are provided. The compounds have the following structure (I): (I) or a pharmaceutically acceptable salt, tautomer, stereoisomer or prodrug thereof, wherein A, R 3a , R 3b , R 4a , R 4b , G 1 , G 2 , G 3 , G 4 , m 1 , m 2 , m 3 , m 4 , L 1 , L 2 and E are as \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10730867B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2020-08-04",
+        "priority_date": "2015-09-28"
+      }
+    },
+    {
+      "event_id": "8ee234d9aa1abaf2",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10858343B2/en",
+      "published_at": "2016-09-26",
+      "summary": "Compounds having activity as inhibitors of G12C mutant KRAS protein are provided. The compounds have the following structure (I): (I) or a pharmaceutically acceptable salt, tautomer, stereoisomer or prodrug thereof wherein Z, Y R 3a , R 3b , R 4a , R 4b , G 1 , G 2 , G 3 , G 4 , L 1 , m 1 , m 2 , m 3 , m 4 , n and E are as \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10858343B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2020-12-08",
+        "priority_date": "2015-09-28"
+      }
+    },
+    {
+      "event_id": "db6ff0ff1c62a652",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors",
+      "url": "https://patents.google.com/patent/US12291539B2/en",
+      "published_at": "2024-07-24",
+      "summary": "The present disclosure provides compounds and methods useful in the treatment and suppression of cancer, for example, useful for treating or suppressing cancers characterized by KRAS G12C. Also provided are pharmaceutical compositions containing such compounds and processes for preparing such \u2026",
+      "company_names": [
+        "Frontier Medicines Corporation"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__frontier-medicines-c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US12291539B2",
+        "assignee": "Frontier Medicines Corporation",
+        "grant_date": "2025-05-06",
+        "priority_date": "2021-11-05"
+      }
+    },
+    {
+      "event_id": "6ff65cc1b6f13651",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors and methods of using the same",
+      "url": "https://patents.google.com/patent/AU2019278998B2/en",
+      "published_at": "2019-05-31",
+      "summary": "Provided herein are KRAS G12C inhibitors, such as composition of the same, and methods of using the same. These inhibitors are useful for treating a number of disorders, including pancreatic, colorectal, and lung cancers.",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__amgen",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2019278998B2",
+        "assignee": "Amgen Inc.",
+        "grant_date": "2023-11-09",
+        "priority_date": "2018-06-01"
+      }
+    },
+    {
+      "event_id": "ddac3f08cd2a9682",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Inhibitors of KRAS G12C mutant proteins",
+      "url": "https://patents.google.com/patent/US10723738B2/en",
+      "published_at": "2019-04-03",
+      "summary": "Compounds having activity as inhibitors of G12C mutant KRAS protein are provided. The compounds have the following structure (I): or a pharmaceutically acceptable salt, tautomer, stereoisomer or prodrug thereof, wherein B, W, X, Y, R 1 , R 2a , R 2b , R 3a , R 3b , R 4a , R 4b , G 1 , G 2 , m 1 , m 2 , L 1 , L 2 and E are \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US10723738B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2020-07-28",
+        "priority_date": "2016-09-29"
+      }
+    },
+    {
+      "event_id": "0450e7a5083f1686",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors and methods of using the same",
+      "url": "https://patents.google.com/patent/AU2019384118B2/en",
+      "published_at": "2019-11-18",
+      "summary": "Provided herein are KRAS G12C inhibitors, composition of the same, and methods of using the same. These inhibitors are useful for treating a number of disorders, including pancreatic, colorectal, and lung cancers.",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__amgen",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2019384118B2",
+        "assignee": "Amgen Inc.",
+        "grant_date": "2025-06-12",
+        "priority_date": "2018-11-19"
+      }
+    },
+    {
+      "event_id": "5b68e879f9b360d0",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C Mutant Protein Inhibitors",
+      "url": "https://patents.google.com/patent/ES2826443T3/en",
+      "published_at": "2015-09-25",
+      "summary": "DESCRIPTION KRAS G12C Mutant Protein Inhibitors Technical field The present invention relates generally to new compounds and methods for their preparation and use as therapeutic or prophylactic agents, for example for the treatment of cancer. Description of Related Art RAS represents a group of \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "Related Art RAS"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "RAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "ES2826443T3",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2021-05-18",
+        "priority_date": "2014-09-25"
+      }
+    },
+    {
+      "event_id": "997a19ed4896ef78",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Tumor KRAS G12C mutation targeting positron tracer agent, preparation method \u2026",
+      "url": "https://patents.google.com/patent/CN114989166B/en",
+      "published_at": "2022-06-02",
+      "summary": "1. The application of a tumor KRAS G12C mutation targeting compound in preparing a nuclide diagnosis positron tracer for KRAS G12C mutation positive tumors is characterized in that: the compound is 18 F-QZLO has the chemical structure: where n=3. 2. A positron tracer comprising a compound of claim \u2026",
+      "company_names": [
+        "\u4e2d\u56fd\u4eba\u6c11\u89e3\u653e\u519b\u7a7a\u519b\u519b\u533b\u5927\u5b66",
+        "F-QZLO"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "QZLO"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__f-qzlo",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN114989166B",
+        "assignee": "\u4e2d\u56fd\u4eba\u6c11\u89e3\u653e\u519b\u7a7a\u519b\u519b\u533b\u5927\u5b66",
+        "grant_date": "2023-10-10",
+        "priority_date": "2022-06-02"
+      }
+    },
+    {
+      "event_id": "2aed7c944506cbfd",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors and methods of using the same",
+      "url": "https://patents.google.com/patent/AU2019262599B2/en",
+      "published_at": "2019-05-03",
+      "summary": "Provided herein are KRAS G12C inhibitors, composition of the same, and methods of using the same. These inhibitors are useful for treating a number of disorders, including pancreatic, colorectal, and lung cancers.",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [
+        "Lung Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__au2019262599b2-amgen",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2019262599B2",
+        "assignee": "Amgen Inc.",
+        "grant_date": "2023-10-12",
+        "priority_date": "2018-05-04"
+      }
+    },
+    {
+      "event_id": "009c1c26026fe939",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Novel KRAS G12C protein inhibitor and preparation method and application thereof",
+      "url": "https://patents.google.com/patent/CN112430234B/en",
+      "published_at": "2020-08-24",
+      "summary": "The invention belongs to the field of medicinal chemistry and relates to a novel KRAS G12C protein inhibitor and its preparation method and application. Specifically, the present invention provides a compound with the structure of formula I, which can be used as a highly effective KRAS G12C protein \u2026",
+      "company_names": [
+        "\u4fe1\u8fbe\u751f\u7269\u5236\u836f(\u82cf\u5dde)\u6709\u9650\u516c\u53f8"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.232,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN112430234B",
+        "assignee": "\u4fe1\u8fbe\u751f\u7269\u5236\u836f(\u82cf\u5dde)\u6709\u9650\u516c\u53f8",
+        "grant_date": "2023-04-28",
+        "priority_date": "2019-08-26"
+      }
+    },
+    {
+      "event_id": "3ac252f04ef6c363",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Iodine-labeled tumor KRAS G12C mutation targeting tracer, preparation method \u2026",
+      "url": "https://patents.google.com/patent/CN114920741B/en",
+      "published_at": "2022-06-02",
+      "summary": "1. The application of the iodine-labeled tumor KRAS G12C mutation targeting compound in preparing a human or animal KRAS G12C mutation positive tumor radiodiagnosis probe is characterized in that: the compound is I-QZLO, and the chemical structure is as follows: wherein I is 131 I\u3002 2. A radiotracer \u2026",
+      "company_names": [
+        "\u4e2d\u56fd\u4eba\u6c11\u89e3\u653e\u519b\u7a7a\u519b\u519b\u533b\u5927\u5b66"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "QZLO"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN114920741B",
+        "assignee": "\u4e2d\u56fd\u4eba\u6c11\u89e3\u653e\u519b\u7a7a\u519b\u519b\u533b\u5927\u5b66",
+        "grant_date": "2023-08-22",
+        "priority_date": "2022-06-02"
+      }
+    },
+    {
+      "event_id": "4634237ddd370e82",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Small molecule inhibitors of kras g12c mutant",
+      "url": "https://patents.google.com/patent/EP4329749A1/en",
+      "published_at": "2022-04-27",
+      "summary": "SMALL MOLECULE INHIBITORS OF KRAS G12C MUTANT CROSS REFERENCE TO RELATED APPLICATION [0001] The present application claims the benefit of U.S. Provisional Application No. 63/180,430, filed April 27, 2021, the entirety of which is incorporated by reference herein. FIELD OF THE INVENTION [0002] The \u2026",
+      "company_names": [
+        "U.S. Provisional Application No",
+        "Merck Sharp &amp; Dohme LLC"
+      ],
+      "compound_names": [
+        "april"
+      ],
+      "targets": [
+        "CROSS",
+        "FIELD",
+        "KRAS",
+        "KRAS G12C",
+        "LLC",
+        "MUTANT",
+        "SMALL"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "cross__dohme-llc",
+      "novelty_score": 0.352,
+      "success_score": 0.565,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "EP4329749A1",
+        "assignee": "Merck Sharp &amp; Dohme LLC",
+        "grant_date": "",
+        "priority_date": "2021-04-27"
+      }
+    },
+    {
+      "event_id": "549d532dcb89211c",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Small molecule inhibitors of KRAS G12C mutant",
+      "url": "https://patents.google.com/patent/US12291538B2/en",
+      "published_at": "2023-05-03",
+      "summary": "2. The method of inhibiting KRAS G12C protein according to claim 1 , wherein the compound is: 3. The method of inhibiting KRAS G12C protein according to claim 1 , wherein the compound is: 4. The method of inhibiting KRAS G12C protein according to claim 1 , wherein the compound is: 5. The method of \u2026",
+      "company_names": [
+        "Merck Sharp &amp; Dohme Llc"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__dohme-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US12291538B2",
+        "assignee": "Merck Sharp &amp; Dohme Llc",
+        "grant_date": "2025-05-06",
+        "priority_date": "2019-10-28"
+      }
+    },
+    {
+      "event_id": "64a22308de02340d",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "\u2026 -2-yl)azetidin-1 yl)prop-2-en-1-one derivatives and similar compounds as KRAS \u2026",
+      "url": "https://patents.google.com/patent/US11279689B2/en",
+      "published_at": "2018-01-24",
+      "summary": "Compounds having activity as inhibitors of G12C mutant KRAS protein are provided. The compounds have the following structure (I): or a pharmaceutically acceptable salt, isotopic form or stereoisomer thereof, wherein A is a five-membered heteroaryl comprising 1 or 2 non-adjacent heteroatoms, \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "G12C"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US11279689B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2022-03-22",
+        "priority_date": "2017-01-26"
+      }
+    },
+    {
+      "event_id": "b3d819ad5d810e5d",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Small molecule inhibitors of kras g12c mutant",
+      "url": "https://patents.google.com/patent/EP4031542B1/en",
+      "published_at": "2020-09-18",
+      "summary": "Accordingly, while progress has been made in this field, there remains a need in the art for improved compounds and methods for treatment of cancer, for example, by inhibition of a mutant KRAS, HRAS or NRAS protein ( e.g ., KRAS G12C). Embodiments of the present disclosure fulfill this need and \u2026",
+      "company_names": [
+        "Merck Sharp &amp; Dohme LLC"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HRAS",
+        "KRAS",
+        "KRAS G12C",
+        "LLC",
+        "NRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hras__dohme",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "EP4031542B1",
+        "assignee": "Merck Sharp &amp; Dohme LLC",
+        "grant_date": "2025-10-15",
+        "priority_date": "2019-09-18"
+      }
+    },
+    {
+      "event_id": "c3579df0969d2e64",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C protein inhibitors and uses thereof",
+      "url": "https://patents.google.com/patent/CN115836072B/en",
+      "published_at": "2021-06-03",
+      "summary": "In another aspect, the present disclosure provides a method for treating cancer in an individual in need thereof, the method comprising: (a) Determining whether said cancer is associated with a KRAS G12C mutation, and (B) Administering to the individual an effective amount of a compound of the \u2026",
+      "company_names": [
+        "\u4e0a\u6d77\u5fb7\u742a\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN115836072B",
+        "assignee": "\u4e0a\u6d77\u5fb7\u742a\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "grant_date": "2025-10-14",
+        "priority_date": "2020-06-04"
+      }
+    },
+    {
+      "event_id": "b7961b31fbcaa852",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Tricyclic compound serving as KRAS G12C inhibitor and application thereof",
+      "url": "https://patents.google.com/patent/CN114874234B/en",
+      "published_at": "2022-01-30",
+      "summary": "The present invention provides a novel tricyclic compound represented by formula (I) or a pharmaceutically acceptable salt thereof, a pharmaceutical composition containing the same, and use thereof in the preparation of a drug for preventing and/or treating KRAS G12C mutant tumors.",
+      "company_names": [
+        "\u6c5f\u82cf\u5148\u58f0\u836f\u4e1a\u6709\u9650\u516c\u53f8"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.232,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN114874234B",
+        "assignee": "\u6c5f\u82cf\u5148\u58f0\u836f\u4e1a\u6709\u9650\u516c\u53f8",
+        "grant_date": "2025-10-17",
+        "priority_date": "2021-02-05"
+      }
+    },
+    {
+      "event_id": "4a0490977810f06d",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "\u2026 , pyrido[2,3-d]pyridazine and pyrido[2,3-d]pyrimidine derivatives as KRAS G12C \u2026",
+      "url": "https://patents.google.com/patent/AU2022204026B2/en",
+      "published_at": "2022-06-09",
+      "summary": "BENZISOTHIAZOLE, ISOTHIAZOLO[3,4-BIPYRIDINE, QUINAZOLINE, PHTHALAZINE, PYRIDO[2,3-DIPYRIDAZINE AND PYRIDO[2,3-DIPYRIMIDINE DERIVATIVES AS KRAS G12C INHIBITORS FOR TREATING LUNG, PANCREATIC OR COLORECTAL CANCER ABSTRACT Provided herein are KRAS G12C inhibitors, composition of the same and methods of \u2026",
+      "company_names": [
+        "Amgen Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "LUNG",
+        "PYRIDO"
+      ],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "cancer__au2022204026b2-amgen",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2022204026B2",
+        "assignee": "Amgen Inc.",
+        "grant_date": "2024-06-13",
+        "priority_date": "2016-12-22"
+      }
+    },
+    {
+      "event_id": "a58dfabb7979e741",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Pyridopyrimidine derivatives useful as KRAS G12C and KRAS G12D inhibitors in \u2026",
+      "url": "https://patents.google.com/patent/JP7634003B2/en",
+      "published_at": "2020-10-22",
+      "summary": "The present invention relates to compounds that inhibit KRAS G12C and KRAS G12D proteins; methods of using the compounds to treat diseases or conditions, such as cancer; and pharmaceutical compositions containing the compounds. KRAS gene mutations are common in pancreatic, lung adenocarcinoma, \u2026",
+      "company_names": [
+        "\u30a2\u30e0\u30b8\u30a8\u30f3\u30fb\u30a4\u30f3\u30b3\u30fc\u30dd\u30ec\u30fc\u30c6\u30c4\u30c9"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C",
+        "KRAS G12D"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "JP7634003B2",
+        "assignee": "\u30a2\u30e0\u30b8\u30a8\u30f3\u30fb\u30a4\u30f3\u30b3\u30fc\u30dd\u30ec\u30fc\u30c6\u30c4\u30c9",
+        "grant_date": "2025-02-20",
+        "priority_date": "2019-10-24"
+      }
+    },
+    {
+      "event_id": "3d71d9fa25ab67d3",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors and uses thereof",
+      "url": "https://patents.google.com/patent/CN114096544B/en",
+      "published_at": "2020-05-20",
+      "summary": "7. A pharmaceutical composition comprising the compound of claim 1 and a pharmaceutically acceptable diluent or excipient. 8. Use of a compound of claim 1 in the preparation of a medicament for treating cancer mediated by the KRAS G12C mutation in a subject in need thereof. 9. The compound of claim \u2026",
+      "company_names": [
+        "\u52a0\u5dde\u7406\u5de5\u5b66\u9662"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN114096544B",
+        "assignee": "\u52a0\u5dde\u7406\u5de5\u5b66\u9662",
+        "grant_date": "2025-08-12",
+        "priority_date": "2019-05-20"
+      }
+    },
+    {
+      "event_id": "29076bdadfca4354",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "KRAS G12C inhibitors and uses thereof",
+      "url": "https://patents.google.com/patent/CN112225734B/en",
+      "published_at": "2020-10-23",
+      "summary": "The present invention relates to KRAS G12C inhibitors and uses thereof. Specifically, the present invention provides a compound represented by formula (I), or a stereoisomer or atropisomer thereof, or a pharmaceutically acceptable salt thereof. , or its tautomer, or its prodrug.",
+      "company_names": [
+        "\u5357\u4eac\u745e\u6377\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras-g12c",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CN112225734B",
+        "assignee": "\u5357\u4eac\u745e\u6377\u533b\u836f\u79d1\u6280\u6709\u9650\u516c\u53f8",
+        "grant_date": "2021-12-07",
+        "priority_date": "2019-10-25"
+      }
+    },
+    {
+      "event_id": "d4a9a09d27ed41de",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Substituted quinazolines as inhibitors of KRAS G12C",
+      "url": "https://patents.google.com/patent/US11878985B2/en",
+      "published_at": "2020-12-17",
+      "summary": "1. A method for covalently binding the cysteine 12 residue of a KRAS G12C protein in a human subject with a KRAS G12C-mutated cancer, wherein the method comprises administering to the human subject in need thereof a pharmaceutical composition comprising a pharmaceutically acceptable carrier and a \u2026",
+      "company_names": [
+        "Araxes Pharma Llc",
+        "KRAS G12C 1"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12C"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__araxes-pharma-llc",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US11878985B2",
+        "assignee": "Araxes Pharma Llc",
+        "grant_date": "2024-01-23",
+        "priority_date": "2013-10-10"
+      }
+    }
+  ]
+}

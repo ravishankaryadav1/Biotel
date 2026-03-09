@@ -1,0 +1,739 @@
+{
+  "query": "G12D",
+  "run_at": "2026-03-08T16:33:34.373550",
+  "events": [
+    {
+      "event_id": "11ff36e8233f6d54",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Arp2/3 complex and \u03b21 integrin drive an invasive front through extracellular matrix adaptation in pancreatic cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41793310/",
+      "published_at": "2026 Mar 7",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Int J Cancer",
+        "pmid": "41793310"
+      }
+    },
+    {
+      "event_id": "5b7305117d2b2e43",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Spatial transcriptomics profiling of small intestine adenocarcinoma and adenoma in humans and a murine model with KRAS(G12D) and loss of CDKN2a-p16.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41763535/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "KRAS(G12D",
+        "CDKN2a"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__cdkn2a",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Am J Pathol",
+        "pmid": "41763535"
+      }
+    },
+    {
+      "event_id": "38c340b7956d7027",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "A novel Dual-guide CRISPR-Cas13 strategy improves specificity for single-nucleotide variant detection.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41755633/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "Nucleic Acids Res 41755633"
+      ],
+      "compound_names": [],
+      "targets": [
+        "CRISPR"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "crispr__nucleic-acids-res-41",
+      "novelty_score": 0.197,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Nucleic Acids Res",
+        "pmid": "41755633"
+      }
+    },
+    {
+      "event_id": "5a1587b094491fcb",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Next-Generation Sequencing-Based Detection of KRAS G12D Variants in Colorectal Cancer: A Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41751558/",
+      "published_at": "2026 Jan 3",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12D"
+      ],
+      "indications": [
+        "Colorectal Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Genes (Basel)",
+        "pmid": "41751558"
+      }
+    },
+    {
+      "event_id": "dceca09e9d055a10",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "A Novel Mouse Model to Identify Antigen-Specific Immune Responses in Pancreatic Cancer Cachexia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41749840/",
+      "published_at": "2026 Feb 1",
+      "summary": "",
+      "company_names": [
+        "Cancers (Basel"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.197,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cancers (Basel)",
+        "pmid": "41749840"
+      }
+    },
+    {
+      "event_id": "e2186a40831498d2",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Chronic cadmium exposure promotes TRPM7-dependent acquisition of a myofibroblast-like phenotype in pancreatic stellate cells.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41748892/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "TRPM7"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "trpm7",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cell Biol Toxicol",
+        "pmid": "41748892"
+      }
+    },
+    {
+      "event_id": "263fc0d4eabd928c",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Discovery of a Novel Dual-Targeting KRAS(G12D)/HDAC Peptide Inhibitor for the Treatment of Pancreatic Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41736662/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "HDAC",
+        "KRAS"
+      ],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hdac__the-treatment-of-pan",
+      "novelty_score": 0.331,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Med Chem",
+        "pmid": "41736662"
+      }
+    },
+    {
+      "event_id": "9c5f137a6fa250f7",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Covalent drug discovery: Progress against key targets, emerging strategies and lessons learnt.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41736234/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Br J Pharmacol",
+        "pmid": "41736234"
+      }
+    },
+    {
+      "event_id": "1df8e139da217b8b",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Combination of PARP and KRAS(G12D) inhibitors enhances therapeutic efficacy by exploiting vulnerabilities in PDAC.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41735281/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "KRAS(G12D"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "PARP"
+      ],
+      "indications": [
+        "Pdac"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__kras(g12d",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Nat Commun",
+        "pmid": "41735281"
+      }
+    },
+    {
+      "event_id": "02f0acefa30adf3b",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Amplification-free CRISPR/Cas13a-based electrochemical biosensor for the detection of circulating tumor RNA using RNA-3Ag\u207a probes on Au porous-lattice nanoelectrode.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41731584/",
+      "published_at": "2026 Feb 2",
+      "summary": "",
+      "company_names": [
+        "Roche",
+        "RNA"
+      ],
+      "compound_names": [],
+      "targets": [
+        "CRISPR",
+        "RNA"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "crispr__rna",
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Biol Eng",
+        "pmid": "41731584"
+      }
+    },
+    {
+      "event_id": "594b310e2a2c7e53",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Risk stratification by minimal residual disease detection and ctDNA dynamics from personalised assays in stage II-III colorectal cancer in a UK multi-centre prospective study (TRACC Part B)",
+      "url": "https://doi.org/10.21203/rs.3.rs-8574150/v1",
+      "published_at": "2026-02-10",
+      "summary": "<title>Abstract</title>  <p>  Background  Circulating tumour DNA (ctDNA) detects minimal residual disease (MRD) and predicts recurrence in resected colorectal cancer (CRC), with implications for adjuvant chemotherapy (ACT) decision-making. Longitudinal ctDNA quantification and dynamics are less well...",
+      "company_names": [
+        "MRD"
+      ],
+      "compound_names": [],
+      "targets": [
+        "ACT",
+        "DNA",
+        "MRD",
+        "TRACC"
+      ],
+      "indications": [
+        "Colorectal Cancer",
+        "Crc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "act__crc",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8574150/v1"
+      }
+    },
+    {
+      "event_id": "67e2224e99524cfc",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Systematic Computational Optimization and Population Shift Analysis of 8-Substituted Adenosine Analogs: A Multi-Parameter Framework for Navigating the KRAS G12D Switch II Pocket",
+      "url": "https://doi.org/10.3762/bxiv.2026.2.v1",
+      "published_at": "2026-01-09",
+      "summary": "The therapeutic inhibition of the KRAS G12D mutation remains a paramount challenge in precision oncology, as the chemically inert and negatively charged aspartate residue at position 12 necessitates high-fidelity non-covalent intervention. In this study, we propose a rational design strategy based o...",
+      "company_names": [
+        "Multi-Parameter Framework",
+        "Beilstein Archives"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12D"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__beilstein-archives",
+      "novelty_score": 0.132,
+      "success_score": 0.42,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Beilstein Archives",
+        "doi": "10.3762/bxiv.2026.2.v1"
+      }
+    },
+    {
+      "event_id": "b3ba9804a9f5ecee",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "CD69 Blockade Restores the Bone Marrow Niche and Delays Leukemogenesis in a Mouse Model of NrasG12D-driven Chronic Myelomonocytic Leukemia",
+      "url": "https://doi.org/10.21203/rs.3.rs-8277899/v1",
+      "published_at": "2025-12-13",
+      "summary": "<title>Abstract</title>  <p>  A subset of patients with chronic myelomonocytic leukemia (CMML) carry  <italic>NRAS</italic>  mutations, which are associated with shorter overall survival and higher risk of leukemic transformation. The precise impact of  <italic>NRAS</italic>  mutations on the bone m...",
+      "company_names": [
+        "the Bone Marrow Niche",
+        "CMML"
+      ],
+      "compound_names": [],
+      "targets": [
+        "CD69",
+        "CMML",
+        "NRAS"
+      ],
+      "indications": [
+        "Leukemia"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "cd69__cmml",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8277899/v1"
+      }
+    },
+    {
+      "event_id": "90d3a6b6486ae724",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "MOONRAY-01, A Study of LY3962673 in Participants With KRAS G12D-Mutant Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06586515",
+      "published_at": "2024-09-12",
+      "summary": "The main purpose of this study is to assess safety \\& tolerability and antitumor activity of LY3962673 as monotherapy and in combination with other chemotherapy agents in participants with KRAS G12D-mutant advanced solid tumor types. The study is expected to last approximately 5 years....",
+      "company_names": [
+        "Eli Lilly and Company"
+      ],
+      "compound_names": [],
+      "targets": [
+        "KRAS",
+        "KRAS G12D"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "kras__eli-lilly",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT06586515",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Eli Lilly and Company"
+      }
+    },
+    {
+      "event_id": "28cb1d8e09231817",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of mRNA-5671/V941 as Monotherapy and in Combination With Pembrolizumab (V941-001)",
+      "url": "https://clinicaltrials.gov/study/NCT03948763",
+      "published_at": "2019-06-26",
+      "summary": "This study will determine the safety and tolerability and establish a preliminary recommended Phase 2 dose of V941(mRNA-5671/V941) as a monotherapy and in combination with pembrolizumab infusion....",
+      "company_names": [
+        "Merck Sharp & Dohme LLC"
+      ],
+      "compound_names": [
+        "pembrolizumab"
+      ],
+      "targets": [
+        "LLC"
+      ],
+      "indications": [],
+      "trial_phase": "Phase 2",
+      "modality": null,
+      "program_id": "llc__merck",
+      "novelty_score": 0.292,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT03948763",
+        "status": "TERMINATED",
+        "phase": "",
+        "sponsor": "Merck Sharp & Dohme LLC"
+      }
+    },
+    {
+      "event_id": "d275ad18e15920e7",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "HRS 4642 Injection Combined With AG Versus Placebo Combined With AG Therapy in First-Line Advanced or Metastatic Pancreatic Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07232875",
+      "published_at": "2025-12",
+      "summary": "This study investigates the first-line treatment of advanced pancreatic cancer with KRAS G12D mutation. Patients were randomized 1:1 to receive either the experimental regimen HRS-4642 plus AG or the control regimen AG alone....",
+      "company_names": [
+        "Jiangsu HengRui Medicine Co., Ltd.",
+        "HRS-4642 plus AG"
+      ],
+      "compound_names": [
+        "HRS-4642"
+      ],
+      "targets": [
+        "HRS",
+        "KRAS",
+        "KRAS G12D"
+      ],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hrs__ag",
+      "novelty_score": 0.372,
+      "success_score": 0.642,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07232875",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "",
+        "sponsor": "Jiangsu HengRui Medicine Co., Ltd."
+      }
+    },
+    {
+      "event_id": "7da3b0b8c03c5150",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study to Find a Suitable Dose of ASP4396 in Adults With Solid Tumors",
+      "url": "https://clinicaltrials.gov/study/NCT06364696",
+      "published_at": "2024-04-16",
+      "summary": "Genes contain genetic code which tell the body which proteins to make. Some types of cancer are caused by changes, or mutations, in a gene called KRAS. Researchers are looking for ways to stop the actions of abnormal proteins made from the mutated KRAS gene. The so-called G12D mutation in the KRAS g...",
+      "company_names": [
+        "Astellas Pharma Inc",
+        "G12D"
+      ],
+      "compound_names": [
+        "ASP4396"
+      ],
+      "targets": [
+        "ASP4396",
+        "KRAS"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "asp4396__astellas-pharma-inc",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06364696",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Astellas Pharma Inc"
+      }
+    },
+    {
+      "event_id": "d27245c4d6099d89",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07409272",
+      "published_at": "2026-02-17",
+      "summary": "Pancreatic cancer is difficult to diagnose early. By the time people have been diagnosed, the cancer has usually spread to other parts of the body (metastatic). The standard treatment is chemotherapy, but other treatments are needed to improve outcomes in people with pancreatic cancer. The first tre...",
+      "company_names": [
+        "Astellas Pharma Global Development, Inc.",
+        "NALIRIFOX Chemotherapies"
+      ],
+      "compound_names": [
+        "setidegrasib"
+      ],
+      "targets": [],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct07409272__astellas-pharma-glob",
+      "novelty_score": 0.232,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07409272",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Astellas Pharma Global Development, Inc."
+      }
+    },
+    {
+      "event_id": "b5601ea04c77d6b5",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study of RAS(ON) Inhibitors in Patients With Advanced RAS-mutated NSCLC",
+      "url": "https://clinicaltrials.gov/study/NCT06162221",
+      "published_at": "2024-01-18",
+      "summary": "The purpose of this platform study is to evaluate the safety, tolerability, pharmacokinetics (PK), and preliminary antitumor activity of novel RAS(ON) inhibitors as a monotherapy or combined with Standard(s) of Care (SOC) or with each other.\n\nThe first four subprotocols include the following:\n\nSubpr...",
+      "company_names": [
+        "Revolution Medicines, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "RAS",
+        "SOC"
+      ],
+      "indications": [
+        "Nsclc",
+        "Sclc"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct06162221__nsclc",
+      "novelty_score": 0.386,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT06162221",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Revolution Medicines, Inc."
+      }
+    },
+    {
+      "event_id": "e15adddd4a584ccc",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Phase I Study of HRS-4642 in Patients With Advanced Solid Tumors Harboring KRAS G12D Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT05533463",
+      "published_at": "2022-09-21",
+      "summary": "The study is being conducted to evaluate the safety and tolerability of HRS-4642 in patients with advanced solid tumors harboring KRAS G12D mutation.To estimate the maximum tolerated dose (MTD) and/or a biologically active dose (eg, recommended phase 2 dose \\[RP2D\\]) within investigated subject popu...",
+      "company_names": [
+        "Jiangsu HengRui Medicine Co., Ltd."
+      ],
+      "compound_names": [
+        "HRS-4642"
+      ],
+      "targets": [
+        "HRS",
+        "KRAS",
+        "KRAS G12D",
+        "MTD"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": "Phase 2",
+      "modality": null,
+      "program_id": "hrs__jiangsu-hengrui-medi",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05533463",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Jiangsu HengRui Medicine Co., Ltd."
+      }
+    },
+    {
+      "event_id": "67ffee81f4c0d932",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study to Learn How Fluconazole, Carbamazepine and Itraconazole Affect How the Body Processes ASP3082 in Healthy Adults",
+      "url": "https://clinicaltrials.gov/study/NCT07395024",
+      "published_at": "2026-02-03",
+      "summary": "Genes give your body instructions on how to make proteins. Proteins are needed to keep the body working properly. Many types of cancer are caused by changes in certain genes, making them faulty. Some people with solid tumors have a faulty KRAS gene. One such change in the KRAS gene is called a G12D ...",
+      "company_names": [
+        "Astellas Pharma Global Development, Inc.",
+        "Healthy Adults Genes",
+        "G12D"
+      ],
+      "compound_names": [
+        "ASP3082"
+      ],
+      "targets": [
+        "ASP3082",
+        "KRAS"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "asp3082__astellas-pharma-glob",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07395024",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Astellas Pharma Global Development, Inc."
+      }
+    },
+    {
+      "event_id": "03ca698eb2f5e68b",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Phase II Study to Evaluate GFH375 in Patients With KRAS G12D Mutant Metastatic Pancreatic Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT07026916",
+      "published_at": "2025-08",
+      "summary": "This is a multicenter, open-label, phase II study to explore the efficacy, safety/tolerability and pharmacokinetics (PK) of GFH375 in in Patients with Previously Treated KRAS G12D Mutant Metastatic Pancreatic Cancer....",
+      "company_names": [
+        "Genfleet Therapeutics (Shanghai) Inc."
+      ],
+      "compound_names": [
+        "GFH375"
+      ],
+      "targets": [
+        "GFH375",
+        "KRAS",
+        "KRAS G12D"
+      ],
+      "indications": [
+        "Pancreatic Cancer"
+      ],
+      "trial_phase": "Phase Ii",
+      "modality": null,
+      "program_id": "gfh375__genfleet-therapeutic",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT07026916",
+        "status": "WITHDRAWN",
+        "phase": "",
+        "sponsor": "Genfleet Therapeutics (Shanghai) Inc."
+      }
+    },
+    {
+      "event_id": "0fe7dbc84e2a7713",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Study of HRS-4642 in Patients With Advanced Solid Tumors Harboring KRAS G12D Mutation",
+      "url": "https://clinicaltrials.gov/study/NCT06385678",
+      "published_at": "2024-07-05",
+      "summary": "The study is being conducted to evaluate the safety, tolerability, and efficacy of HRS-4642 in combination with antitumor medicine in patients with advanced solid tumors harboring KRAS G12D mutation....",
+      "company_names": [
+        "Jiangsu HengRui Medicine Co., Ltd."
+      ],
+      "compound_names": [
+        "HRS-4642"
+      ],
+      "targets": [
+        "HRS",
+        "KRAS",
+        "KRAS G12D"
+      ],
+      "indications": [
+        "Solid Tumor",
+        "Solid Tumors"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hrs__jiangsu-hengrui-medi",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT06385678",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "sponsor": "Jiangsu HengRui Medicine Co., Ltd."
+      }
+    }
+  ]
+}

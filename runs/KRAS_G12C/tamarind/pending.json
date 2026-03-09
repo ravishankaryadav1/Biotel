@@ -1,0 +1,94 @@
+[
+  {
+    "job_name": "af_KRAS_20260308133813",
+    "job_type": "alphafold",
+    "feature": 17,
+    "submitted_at": "2026-03-08T13:38:15.782604",
+    "status": "SUBMITTED",
+    "context": {
+      "target": "KRAS",
+      "sequence": "MTEYKLVVVGACGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAG\u2026",
+      "query": "KRAS G12C",
+      "competing_companies": [
+        "Amgen",
+        "Amgen Inc.",
+        "Characterization of Divarasib",
+        "Eli Lilly And Company",
+        "Hoffmann-La Roche"
+      ]
+    },
+    "result_files": [
+      "best_model.pdb",
+      "scores.json"
+    ]
+  },
+  {
+    "job_name": "af_KRAS_G12C_20260308133815",
+    "job_type": "alphafold",
+    "feature": 17,
+    "submitted_at": "2026-03-08T13:38:17.264774",
+    "status": "SUBMITTED",
+    "context": {
+      "target": "KRAS G12C",
+      "sequence": "MTEYKLVVVGACGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAG\u2026",
+      "query": "KRAS G12C",
+      "competing_companies": [
+        "Amgen",
+        "Amgen Inc.",
+        "Characterization of Divarasib",
+        "Hoffmann-La Roche",
+        "NCT05722327 ACTIVE_NOT_RECRUITING"
+      ]
+    },
+    "result_files": [
+      "best_model.pdb",
+      "scores.json"
+    ]
+  },
+  {
+    "job_name": "af_KRAS_20260308134001",
+    "job_type": "alphafold",
+    "feature": 17,
+    "submitted_at": "2026-03-08T13:40:04.028336",
+    "status": "SUBMITTED",
+    "context": {
+      "target": "KRAS",
+      "sequence": "MTEYKLVVVGACGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAG\u2026",
+      "query": "KRAS G12C",
+      "competing_companies": [
+        "Amgen",
+        "Amgen Inc.",
+        "Characterization of Divarasib",
+        "Eli Lilly And Company",
+        "Hoffmann-La Roche"
+      ]
+    },
+    "result_files": [
+      "best_model.pdb",
+      "scores.json"
+    ]
+  },
+  {
+    "job_name": "af_KRAS_G12C_20260308134004",
+    "job_type": "alphafold",
+    "feature": 17,
+    "submitted_at": "2026-03-08T13:40:05.718332",
+    "status": "SUBMITTED",
+    "context": {
+      "target": "KRAS G12C",
+      "sequence": "MTEYKLVVVGACGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAG\u2026",
+      "query": "KRAS G12C",
+      "competing_companies": [
+        "Amgen",
+        "Amgen Inc.",
+        "Characterization of Divarasib",
+        "Hoffmann-La Roche",
+        "NCT05722327 ACTIVE_NOT_RECRUITING"
+      ]
+    },
+    "result_files": [
+      "best_model.pdb",
+      "scores.json"
+    ]
+  }
+]

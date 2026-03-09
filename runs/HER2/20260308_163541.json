@@ -1,0 +1,1278 @@
+{
+  "query": "HER2",
+  "run_at": "2026-03-08T16:35:41.658977",
+  "events": [
+    {
+      "event_id": "b598f60d452fb315",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "GeoMx and RNAscope: A Comparative Assessment of Their Utility for Spatial mRNA Expression Profiling in Formalin-Fixed Breast Cancer Tissue.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41795633/",
+      "published_at": "2026 Mar 8",
+      "summary": "",
+      "company_names": [
+        "RNAscope",
+        "GeoMx"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Cytometry A",
+        "pmid": "41795633"
+      }
+    },
+    {
+      "event_id": "dde53b8ed57ab1a5",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Efficacy and safety of electrochemotherapy in the treatment of cutaneous and sub-cutaneous recurrence from breast cancer: A single-center cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41795433/",
+      "published_at": "2026 Mar 5",
+      "summary": "",
+      "company_names": [
+        "Roche"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Eur J Surg Oncol",
+        "pmid": "41795433"
+      }
+    },
+    {
+      "event_id": "454dea3615678033",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "[Inavolisib plus fulvestrant-palbociclib\u00a0-\u00a0advanced or metastatic breast cancers hormone receptor-positive, HER2-negative, PIK3CA-mutated, endocrine-resistant, in the first-line setting].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41794592/",
+      "published_at": "2026 Mar 6",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [
+        "inavolisib",
+        "palbociclib"
+      ],
+      "targets": [
+        "HER2",
+        "PIK3CA"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2",
+      "novelty_score": 0.317,
+      "success_score": 0.49,
+      "confidence": 0.5,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "Bull Cancer",
+        "pmid": "41794592"
+      }
+    },
+    {
+      "event_id": "fe0570e745861b90",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Differential Clinical Outcomes of Palliative Radiotherapy among Different Molecular Subtypes of Metastatic Breast Cancer: A Prospective Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41793681/",
+      "published_at": "2026 Mar 1",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.39,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Asian Pac J Cancer Prev",
+        "pmid": "41793681"
+      }
+    },
+    {
+      "event_id": "90937d4a7400fb5d",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Pertuzumab and Pathological Complete Response in Early HER2+ Breast Cancer: A Systematic Review and Meta-analysis of Real-World Studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41793659/",
+      "published_at": "2026 Mar 1",
+      "summary": "",
+      "company_names": [
+        "Pertuzumab and Pathological Complete Response",
+        "Real-World Studies"
+      ],
+      "compound_names": [
+        "pertuzumab"
+      ],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__pertuzumab-and-patho",
+      "novelty_score": 0.297,
+      "success_score": 0.49,
+      "confidence": 0.6,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "Asian Pac J Cancer Prev",
+        "pmid": "41793659"
+      }
+    },
+    {
+      "event_id": "c1207e68a1c8e116",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "A novel triaptosis-related prognostic signature to assess the clinical value in HER2-low breast cancer: evidence from clinical cohorts and experimental validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41793564/",
+      "published_at": "2026 Mar 7",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2",
+      "novelty_score": 0.331,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Apoptosis",
+        "pmid": "41793564"
+      }
+    },
+    {
+      "event_id": "09f4fc65524a9a25",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Clinicopathological Landscape and Survival Outcomes of HER2-Low Breast Cancer in a Large Arab Cohort.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41792988/",
+      "published_at": "2026 Mar 6",
+      "summary": "",
+      "company_names": [
+        "Clinicopathological Landscape and"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__clinicopathological-",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "World J Surg",
+        "pmid": "41792988"
+      }
+    },
+    {
+      "event_id": "f887be73bb1e4d2d",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Molecular and Epidemiological Insights into Oral Squamous Cell Carcinoma: Biomarker Profiling for Prognostic and Therapeutic Advancements.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41792067/",
+      "published_at": "2026 Jan",
+      "summary": "",
+      "company_names": [
+        "Biomarker Profiling for",
+        "Prognostic"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.117,
+      "success_score": 0.34,
+      "confidence": 0.6,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "J Coll Physicians Surg Pak",
+        "pmid": "41792067"
+      }
+    },
+    {
+      "event_id": "17ad571c46687cad",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "Real-world progression-free survival and overall survival in patients with HR(+)/HER2(-) advanced breast cancer treated in first-line with ribociclib, endocrine monotherapy or chemotherapy: Results from the observational RIBANNA study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41792052/",
+      "published_at": "2026 Mar 6",
+      "summary": "",
+      "company_names": [
+        "RIBANNA"
+      ],
+      "compound_names": [
+        "ribociclib"
+      ],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__int-j-cancer-4179205",
+      "novelty_score": 0.317,
+      "success_score": 0.49,
+      "confidence": 0.6,
+      "is_material_update": true,
+      "raw_metadata": {
+        "journal": "Int J Cancer",
+        "pmid": "41792052"
+      }
+    },
+    {
+      "event_id": "6234fe473089fa97",
+      "source": "pubmed",
+      "event_type": "paper_published",
+      "title": "[Antibody drug conjugates: Use and optimization in HER2-negative metastatic breast cancers (triple negative, RH+/HER2-)].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41791922/",
+      "published_at": "2026 Mar 5",
+      "summary": "",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2",
+      "novelty_score": 0.251,
+      "success_score": 0.44,
+      "confidence": 0.5,
+      "is_material_update": false,
+      "raw_metadata": {
+        "journal": "Bull Cancer",
+        "pmid": "41791922"
+      }
+    },
+    {
+      "event_id": "9ae2415eb0808f8d",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Absolutely quantitated protein levels to reveal an ER/PR framework governing the full spectrum of breast cancer",
+      "url": "https://doi.org/10.21203/rs.3.rs-8897421/v1",
+      "published_at": "2026-03-03",
+      "summary": "<title>Abstract</title>  <p>Cancer heterogeneity is traditionally attributed to multiple parallel signaling pathways. This belief is challenged here by proposing the ER/PR axis as the dominant pathway underlying the full spectrum of breast cancer. Absolutely quantitated ER, PR, Her2 and Ki67 protein...",
+      "company_names": [],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.7,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8897421/v1"
+      }
+    },
+    {
+      "event_id": "58239e973b7c9a71",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "GPNMB Mediated Immune Modulation in Triple Negative Breast Cancer: Transcriptomic Analysis of GPNMB Knockdown in TAM CoCultures Reveals Therapeutic Targeting Opportunities",
+      "url": "https://doi.org/10.21203/rs.3.rs-8976503/v2",
+      "published_at": "2026-03-03",
+      "summary": "<title>Abstract</title>  <p>Triple Negative Breast Cancer (TNBC) can be regarded as one of the most aggressive and therapeutically challenging forms of cancer. It is responsible for 10\u201315% of all breast cancer cases worldwide along with significantly low success rate in prognosis when compared to ho...",
+      "company_names": [
+        "TAM CoCultures Reveals Therapeutic Targeting Opportunities"
+      ],
+      "compound_names": [],
+      "targets": [
+        "GPNMB",
+        "TAM",
+        "TNBC"
+      ],
+      "indications": [
+        "Breast Cancer",
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "gpnmb__tam-cocultures-revea",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8976503/v2"
+      }
+    },
+    {
+      "event_id": "30d9905db1edf9ef",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Comparison of Anthracycline-Containing and Anthracycline-Free Neoadjuvant Regimens in HER2-Positive Breast Cancer",
+      "url": "https://doi.org/10.21203/rs.3.rs-8673435/v1",
+      "published_at": "2026-03-02",
+      "summary": "<title>Abstract</title>  <p>Background  Concurrent administration of anti-HER2 therapies and chemotherapy has significantly improved response rates (43%\u201355%). However, the potential for cardiotoxicity when combining anti-HER2 agents with anthracyclines remains a concern. Consequently, anthracycline-...",
+      "company_names": [
+        "Anthracycline-Free Neoadjuvant"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__anthracycline-free-n",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8673435/v1"
+      }
+    },
+    {
+      "event_id": "a5840eb3e11d5ef4",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Bovine Holo-lactoferrin inhibits tumor growth and metastasis induced by BPA in murine triple negative breast cancer models",
+      "url": "https://doi.org/10.21203/rs.3.rs-8904788/v1",
+      "published_at": "2026-03-02",
+      "summary": "<title>Abstract</title>  <p>  Breast cancer is the leading cause of cancer-related deaths in worldwide women. Triple negative breast cancer (TNBC) subtype does not express progesterone, estrogen and Her2 receptors. Bisphenol A (BPA) is an endocrine-disrupting chemical used in plastics and epoxy resi...",
+      "company_names": [
+        "estrogen and",
+        "Breast"
+      ],
+      "compound_names": [],
+      "targets": [
+        "BPA",
+        "HER2",
+        "TNBC"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "bpa__breast",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8904788/v1"
+      }
+    },
+    {
+      "event_id": "f53552738d21c53c",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "GPNMB Mediated Immune Modulation in Triple Negative Breast Cancer: Transcriptomic Analysis of GPNMB Knockdown in TAM CoCultures Reveals Therapeutic Targeting Opportunities",
+      "url": "https://doi.org/10.21203/rs.3.rs-8976503/v1",
+      "published_at": "2026-02-27",
+      "summary": "<title>Abstract</title>  <p>Triple Negative Breast Cancer (TNBC) can be regarded as one of the most aggressive and therapeutically chal- lenging forms of cancer. It is responsible for 10\u201315% of all breast cancer cases worldwide along with significantly low success rate in prognosis when compared to ...",
+      "company_names": [
+        "TAM CoCultures Reveals Therapeutic Targeting Opportunities"
+      ],
+      "compound_names": [],
+      "targets": [
+        "GPNMB",
+        "TAM",
+        "TNBC"
+      ],
+      "indications": [
+        "Breast Cancer",
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "gpnmb__tam-cocultures-revea",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8976503/v1"
+      }
+    },
+    {
+      "event_id": "0ed7c641e9581354",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Associations Between the 21-Gene Oncotype DX Recurrence Score, Ki67, and Race in Early Breast Cancer: An Analysis of the National Cancer Database",
+      "url": "https://doi.org/10.21203/rs.3.rs-8397787/v1",
+      "published_at": "2026-02-27",
+      "summary": "<title>Abstract</title>  <p>  <bold>Purpose:</bold>  The study examines the association between the Oncotype DX recurrence score (RS) and Ki67 expression across racial groups using the National Cancer Database (NCDB) to understand racial disparities in hormone receptor (HR)-positive, HER2-negative e...",
+      "company_names": [
+        "NCDB",
+        "Race"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2",
+        "NCDB"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__ncdb",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8397787/v1"
+      }
+    },
+    {
+      "event_id": "6414a8aa9ccbbd70",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Dual-Region Ultrasound Radiomics for the Non-Invasive Prediction of HER2 Status in Breast Cancer Patients with Equivocal Immunohistochemistry",
+      "url": "https://doi.org/10.21203/rs.3.rs-8217137/v1",
+      "published_at": "2026-02-27",
+      "summary": "<title>Abstract</title>  <p>Objective  To assess the potential of ultrasound (US) radiomics, incorporating intratumoral and peritumoral regions, in predicting human epidermal growth factor receptor 2 (HER2) status in breast cancer patients with uncertain immunohistochemical (IHC) results. Methods  T...",
+      "company_names": [
+        "the Non-Invasive Prediction of HER2 Status",
+        "Equivocal Immunohistochemistry",
+        "IHC"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2",
+        "IHC"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__breast-cancer-patien",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8217137/v1"
+      }
+    },
+    {
+      "event_id": "d232c9f39a699cd9",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Immunohistochemical biomarkers and overall survival in breast cancer: a real-world cohort from Morocco",
+      "url": "https://doi.org/10.21203/rs.3.rs-8378544/v1",
+      "published_at": "2026-02-27",
+      "summary": "<title>Abstract</title>  <p>Background  Breast cancer is the most common malignancy among women worldwide, with marked disparities in survival outcomes across regions (1). In many low- and middle-income countries, immunohistochemistry remains the cornerstone for tumor biological characterization. Th...",
+      "company_names": [
+        "Breast"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": null,
+      "novelty_score": 0.132,
+      "success_score": 0.42,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8378544/v1"
+      }
+    },
+    {
+      "event_id": "14ce7e6c1936d2ba",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Risk of Hepatitis B Reactivation Among HBsAg-Negative, Anti-HBc\u2013Positive Breast Cancer Patients Undergoing Chemotherapy",
+      "url": "https://doi.org/10.21203/rs.3.rs-8874641/v1",
+      "published_at": "2026-02-27",
+      "summary": "<title>Abstract</title>  <p>Background  Hepatitis B virus (HBV) reactivation is a potential complication in HBsAg-negative, anti-HBc\u2013positive patients receiving immunosuppressive cancer therapy. However, real-world evidence describing reactivation risk in breast cancer populations\u2014particularly in th...",
+      "company_names": [
+        "HBV"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HBV"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "hbv__hbv",
+      "novelty_score": 0.266,
+      "success_score": 0.47,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8874641/v1"
+      }
+    },
+    {
+      "event_id": "7168c4ca846f445b",
+      "source": "biorxiv",
+      "event_type": "preprint_published",
+      "title": "Dynamic Monitoring and Identification of Reliable Biomarkers to Predict Efficacy of Bireociclib and Fulvestrant: An Exploratory ctDNA Analysis of the BRIGHT-2 Study",
+      "url": "https://doi.org/10.21203/rs.3.rs-8242447/v1",
+      "published_at": "2026-02-27",
+      "summary": "<title>Abstract</title>  <p>  <bold>Background</bold>  Bireociclib, a novel cyclin-dependent kinase 4 and 6 (CDK4/6) inhibitor, has demonstrated efficacy in hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative advanced breast cancer. This exploratory analysis aime...",
+      "company_names": [],
+      "compound_names": [
+        "bireociclib"
+      ],
+      "targets": [
+        "BRIGHT",
+        "CDK4",
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "bright__bright-2-study",
+      "novelty_score": 0.412,
+      "success_score": 0.52,
+      "confidence": 0.7,
+      "is_material_update": true,
+      "raw_metadata": {
+        "server": "Research Square",
+        "doi": "10.21203/rs.3.rs-8242447/v1"
+      }
+    },
+    {
+      "event_id": "2cea559e528ac886",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Study of Modified Docetaxel, Cisplatin, and Fluorouracil (mDCF) in Unresectable or Metastatic Gastric and Gastroesophageal Junction Adenocarcinoma",
+      "url": "https://clinicaltrials.gov/study/NCT00515411",
+      "published_at": "2006-10-23",
+      "summary": "Chemotherapy given together is a standard way to treat your cancer. One standard treatment includes a combination of docetaxel, cisplatin, and fluorouracil. However, the original combination of these three drugs can cause many side effects. This study is being done to find out if these three drugs c...",
+      "company_names": [
+        "Memorial Sloan Kettering"
+      ],
+      "compound_names": [],
+      "targets": [],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct00515411__completed--memorial-",
+      "novelty_score": 0.172,
+      "success_score": 0.445,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT00515411",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "Memorial Sloan Kettering Cancer Center"
+      }
+    },
+    {
+      "event_id": "909478cc9fa64f82",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "MicroRNA Profiles in Triple Negative Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT04771871",
+      "published_at": "2021-11-29",
+      "summary": "Triple negative breast cancer (TNBC) is an aggressive disease with higher proportion of Blacks affected and in younger age groups. There is no targeted therapy unlike other types of breast cancer such as hormone positive and Human Epidermal Growth factor 2 (HER2) positive subtypes. Chemotherapy is t...",
+      "company_names": [
+        "University College Hospital, Ibadan",
+        "Triple Negative Breast"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2",
+        "TNBC"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__triple-negative-brea",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT04771871",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "University College Hospital, Ibadan"
+      }
+    },
+    {
+      "event_id": "0459845debde9376",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Prognostic Impact of the Neutrophil/Lymphocyte Ratio (NLR) in the Treatment of First-line Metastatic or Locally Advanced Breast Cancer Treated With CDK4/6 Inhibitor.",
+      "url": "https://clinicaltrials.gov/study/NCT05303129",
+      "published_at": "2022-05-27",
+      "summary": "The impact of the inflammatory microenvironment in predicting the benefit of a CDK4/6 inhibitor in the treatment of locally advanced or first line metastatic breast cancer has not yet been studied.\n\nWe propose a multicenter prospective study to confirm the prognostic value of pre-therapy NLR on prog...",
+      "company_names": [
+        "the Neutrophil/Lymphocyte Ratio",
+        "Centre Francois Baclesse"
+      ],
+      "compound_names": [],
+      "targets": [
+        "CDK4",
+        "NLR"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "cdk4__centre-francois-bacl",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT05303129",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "Centre Francois Baclesse"
+      }
+    },
+    {
+      "event_id": "d3fcfe33e01e59a4",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A First in Human Study of BAY2701439 to Look at Safety, How the Body Absorbs, Distributes and Excretes the Drug, and How Well the Drug Works in Participants With Advanced Cancer Expressing the HER2 Protein",
+      "url": "https://clinicaltrials.gov/study/NCT04147819",
+      "published_at": "2020-07-02",
+      "summary": "In this study, researchers want to learn about the safety of drug BAY2701439 and how well the drug works in patients with advanced cancer that has the protein HER2 (Human Epidermal growth factor Receptor 2) and cannot be cured by currently available treatment options. The study will include patients...",
+      "company_names": [
+        "HER2 (Human Epidermal",
+        "COMPLETED",
+        "Excretes",
+        "Bayer"
+      ],
+      "compound_names": [],
+      "targets": [
+        "BAY2701439",
+        "HER2"
+      ],
+      "indications": [
+        "Advanced Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "bay2701439__bayer",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT04147819",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "Bayer"
+      }
+    },
+    {
+      "event_id": "afaf30873ce64390",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "Effects of Granulocyte Colony-stimulating Factor (G-CSF), Trastuzumab, and Vinorelbine on Immune Cell Function",
+      "url": "https://clinicaltrials.gov/study/NCT00169104",
+      "published_at": "2002-07",
+      "summary": "Trastuzumab or Herceptin is an antibody directed against Her-2. Her-2 is a growth factor receptor which is present on the tumors of 25% of patients with breast cancer. The addition of trastuzumab to chemotherapy has been shown in a randomized clinical trial to increase the response rate to chemother...",
+      "company_names": [
+        "G-CSF"
+      ],
+      "compound_names": [
+        "trastuzumab"
+      ],
+      "targets": [
+        "CSF"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "csf__dartmouth-hitchcock-",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT00169104",
+        "status": "TERMINATED",
+        "phase": "",
+        "sponsor": "Dartmouth-Hitchcock Medical Center"
+      }
+    },
+    {
+      "event_id": "c531bf433329858e",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Multicenter, Double-blind, Randomized, Parallel-group, Phase III Study of the Efficacy and Safety of QL1701 Plus Docetaxel Versus Herceptin\u00ae Plus Docetaxel as First Line Therapy in Patients With HER2-positive Metastatic Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05629949",
+      "published_at": "2020-04-29",
+      "summary": "This is a Phase III, double-blind, randomized multicenter study to compare the efficacy and to evaluate the safety and immunogenicity of QL1701 and Herceptin\u00ae in patients with human epidermal growth factor receptor 2 (HER2)-positive, locally recurrent or previously untreated metastatic breast cancer...",
+      "company_names": [
+        "COMPLETED  Qilu Pharmaceutical Co., Ltd."
+      ],
+      "compound_names": [
+        "QL1701"
+      ],
+      "targets": [
+        "HER2",
+        "QL1701"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": "Phase Iii",
+      "modality": null,
+      "program_id": "her2__completed--qilu-phar",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05629949",
+        "status": "COMPLETED",
+        "phase": "",
+        "sponsor": "Qilu Pharmaceutical Co., Ltd."
+      }
+    },
+    {
+      "event_id": "26be84baa0f905fb",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "BettER: Biomarker Driven Early Therapeutic Selection in Patients With HR+ HER2- Metastatic or Unresectable Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05977036",
+      "published_at": "2024-09-25",
+      "summary": "This is a prospective study to assess the impact of biomarker driven, early therapeutic switching and delayed imaging with the incorporation of DiviTum\u00ae serum TK1 activity (\"DiviTum\u00ae TKa\") in patients with HR positive, HER-2 negative metastatic or unresectable breast cancer. Patients will receive fi...",
+      "company_names": [
+        "Biomarker Driven Early Therapeutic Selection",
+        "Washington University School of Medicine",
+        "DiviTum\u00ae"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER",
+        "HER2",
+        "TK1"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her__biomarker-driven-ear",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT05977036",
+        "status": "RECRUITING",
+        "phase": "",
+        "sponsor": "Washington University School of Medicine"
+      }
+    },
+    {
+      "event_id": "138ac7d371a5ef6b",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "SHR9549 in ER Positive HER2 Negative Advanced Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT03596658",
+      "published_at": "2018-07-25",
+      "summary": "This is a phase 1 open label multicentre study of SHR9549 administered orally in patients with advanced estrogen receptor (ER) positive human epidermal receptor 2 (HER2) negative breast cancer. The study design allows an escalation of dose with intensive safety monitoring to ensure the safety of pat...",
+      "company_names": [
+        "Jiangsu HengRui Medicine Co., Ltd."
+      ],
+      "compound_names": [
+        "SHR9549"
+      ],
+      "targets": [
+        "HER2",
+        "SHR9549"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": "Phase 1",
+      "modality": null,
+      "program_id": "her2__er",
+      "novelty_score": 0.372,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT03596658",
+        "status": "TERMINATED",
+        "phase": "",
+        "sponsor": "Jiangsu HengRui Medicine Co., Ltd."
+      }
+    },
+    {
+      "event_id": "c340b3a210e3a37b",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "PD-1 +/- IL-4 Inhibition in ER+ Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT05967884",
+      "published_at": "2023-08-04",
+      "summary": "This proposal is for a Window of Opportunity (WOO) clinical trial using a novel combination of two Health Canada approved agents, cemiplimab (Libtayo) and dupilumab (Dupixent), for off label use in early-stage estrogen receptor positive (ER+) breast cancer....",
+      "company_names": [
+        "Ottawa Hospital Research Institute",
+        "Health Canada",
+        "Dupixent",
+        "Libtayo"
+      ],
+      "compound_names": [
+        "cemiplimab",
+        "dupilumab"
+      ],
+      "targets": [
+        "PD-1",
+        "WOO"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "nct05967884__dupixent",
+      "novelty_score": 0.452,
+      "success_score": 0.595,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "nct_id": "NCT05967884",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "Ottawa Hospital Research Institute"
+      }
+    },
+    {
+      "event_id": "9e8d4f85e977f5c5",
+      "source": "clinicaltrials",
+      "event_type": "trial_registered",
+      "title": "A Single Arm Study of Brain Metastasis in Patients With HER2-positive Breast Cancer",
+      "url": "https://clinicaltrials.gov/study/NCT04767828",
+      "published_at": "2020-05-01",
+      "summary": "The aim of this study was to evaluate the progression time and efficacy of brain tumors in patients with brain metastases from HER2-positive breast cancer treated with Pyrrolidine and Capecitabine combined with brain radiotherapy....",
+      "company_names": [
+        "Hospital"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Breast Cancer"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__breast-cancer",
+      "novelty_score": 0.306,
+      "success_score": 0.545,
+      "confidence": 0.8,
+      "is_material_update": false,
+      "raw_metadata": {
+        "nct_id": "NCT04767828",
+        "status": "UNKNOWN",
+        "phase": "",
+        "sponsor": "Tianjin Medical University Cancer Institute and Hospital"
+      }
+    },
+    {
+      "event_id": "beeec63bca277700",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Method of treating cancer with a pharmaceutical formulation comprising a HER2 \u2026",
+      "url": "https://patents.google.com/patent/US9017671B2/en",
+      "published_at": "2012-10-25",
+      "summary": "wherein the antibody binds to the junction between domains I, II and III of HER2. 6. The method of claim 2 wherein the antibody is a full length antibody. 7. The method of claim 2 wherein the formulation is aqueous and has not been subjected to prior lyophilization. 8. A method of treating HER2- \u2026",
+      "company_names": [
+        "Genentech, Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__genentech",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US9017671B2",
+        "assignee": "Genentech, Inc.",
+        "grant_date": "2015-04-28",
+        "priority_date": "2004-10-20"
+      }
+    },
+    {
+      "event_id": "791bc0b2743537e9",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Multispecific antibodies",
+      "url": "https://patents.google.com/patent/US11851501B2/en",
+      "published_at": "2021-04-16",
+      "summary": "The invention claimed is: 1. A multispecific antibody capable of binding to a first epitope on VEGF and a second epitope on HER2, wherein the multispecific antibody comprises an antigen-binding site comprising a light chain variable domain (V L ) comprising the following complementarity determining \u2026",
+      "company_names": [
+        "Genentech, Inc.",
+        "VEGF"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2",
+        "VEGF"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__genentech",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US11851501B2",
+        "assignee": "Genentech, Inc.",
+        "grant_date": "2023-12-26",
+        "priority_date": "2006-08-30"
+      }
+    },
+    {
+      "event_id": "35c48eda5234f027",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Bispecific her2 antibodies",
+      "url": "https://patents.google.com/patent/EP3129055B1/en",
+      "published_at": "2015-04-10",
+      "summary": "The bispecific HER2 antibody according to any one of the preceding claims, wherein the bispecific HER2 antibody: (a) induces internalization upon binding to the HER2 target; (b) promotes effective lysosomal trafficking following internalization; (c) induces HER2 target degradation; (d) blocks \u2026",
+      "company_names": [
+        "MedImmune, LLC"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2",
+        "LLC"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__ep3129055b1-medimmun",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "EP3129055B1",
+        "assignee": "MedImmune, LLC",
+        "grant_date": "2020-07-01",
+        "priority_date": "2014-04-11"
+      }
+    },
+    {
+      "event_id": "4ed8978c659927b3",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Therapy for drug-resistant cancer by administration of anti-her2 antibody/drug \u2026",
+      "url": "https://patents.google.com/patent/CA3036941C/en",
+      "published_at": "2017-10-05",
+      "summary": "Recue/Date Received 2021-05-19 26. The therapeutic agent according to claim 24, wherein the HER2-overexpressing cancer is cancer given a score of 2+ for the expression of HER2 in an immunohistochemical method and determined as positive for the expression of HER2 in an in situ hybridization method.",
+      "company_names": [
+        "Daiichi Sankyo Company, Limited",
+        "Recue/Date"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__daiichi-sankyo",
+      "novelty_score": 0.152,
+      "success_score": 0.512,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "CA3036941C",
+        "assignee": "Daiichi Sankyo Company, Limited",
+        "grant_date": "2023-02-21",
+        "priority_date": "2016-10-07"
+      }
+    },
+    {
+      "event_id": "f06b077a4fbe2195",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Amino acid sequences directed against HER2 and polypeptides comprising the same \u2026",
+      "url": "https://patents.google.com/patent/US9969805B2/en",
+      "published_at": "2015-01-08",
+      "summary": ", that contains at least one single variable domain that binds HER2 and that cross-blocks the binding to HER2 of at least one of the single variable domains chosen from the group consisting of SEQ ID NOs: 2051-2113 and/or that is cross-blocked from binding to HER2 by at least one of the single \u2026",
+      "company_names": [
+        "Ablynx N.V. 2018-05-15 2007-11-27",
+        "SEQ"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2",
+        "SEQ"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__ablynx-n.v.",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US9969805B2",
+        "assignee": "Ablynx N.V.",
+        "grant_date": "2018-05-15",
+        "priority_date": "2007-11-27"
+      }
+    },
+    {
+      "event_id": "2299f039cb323372",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Bispecific antigen binding constructs targeting HER2",
+      "url": "https://patents.google.com/patent/US12215166B2/en",
+      "published_at": "2022-04-25",
+      "summary": "(b) a second antigen binding polypeptide construct which specifically binds a HER2 ECD4 (extracellular domain 4) antigen on a HER2-expressing cell, wherein the second antigen binding polypeptide construct comprises a second heavy chain variable domain (VH2) and a second light chain variable domain \u2026",
+      "company_names": [
+        "Zymeworks Bc Inc."
+      ],
+      "compound_names": [],
+      "targets": [
+        "ECD4",
+        "HER2",
+        "VH2"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "ecd4__zymeworks",
+      "novelty_score": 0.152,
+      "success_score": 0.465,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US12215166B2",
+        "assignee": "Zymeworks Bc Inc.",
+        "grant_date": "2025-02-04",
+        "priority_date": "2013-11-27"
+      }
+    },
+    {
+      "event_id": "35a4c1f80d6c6bcb",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Anti-HER2 antibody and how to use",
+      "url": "https://patents.google.com/patent/JP7095061B2/en",
+      "published_at": "2020-12-01",
+      "summary": "The anti-HER2 antibody according to any one of claims 1 to 6, wherein the anti-HER2 antibody comprises a non-glycosylation site mutation, and the non-glycosylation site mutation may be a substitution mutation. The anti-HER2 antibody according to any one of claims 1 to 7, wherein the anti-HER2 \u2026",
+      "company_names": [
+        "\u30b8\u30a7\u30cd\u30f3\u30c6\u30c3\u30af\uff0c \u30a4\u30f3\u30b3\u30fc\u30dd\u30ec\u30a4\u30c6\u30c3\u30c9",
+        "Anti-HER2"
+      ],
+      "compound_names": [],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__anti-her2",
+      "novelty_score": 0.286,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "JP7095061B2",
+        "assignee": "\u30b8\u30a7\u30cd\u30f3\u30c6\u30c3\u30af\uff0c \u30a4\u30f3\u30b3\u30fc\u30dd\u30ec\u30a4\u30c6\u30c3\u30c9",
+        "grant_date": "2022-07-04",
+        "priority_date": "2015-06-17"
+      }
+    },
+    {
+      "event_id": "f2500bc3f48fe014",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Monoclonal antibodies against her2 epitope",
+      "url": "https://patents.google.com/patent/US20210122830A1/en",
+      "published_at": "2020-08-26",
+      "summary": "A method for detecting the presence of human epidermal growth factor receptor 2 (HER2) in a sample, comprising: (a) contacting the sample with an antibody which binds to HER2 under conditions that allow for formation of a complex between the antibody and HER2, wherein the antibody comprises a VH \u2026",
+      "company_names": [
+        "Genmab A/S"
+      ],
+      "compound_names": [
+        "genmab"
+      ],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__genmab-a/s",
+      "novelty_score": 0.272,
+      "success_score": 0.562,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US20210122830A1",
+        "assignee": "Genmab A/S",
+        "grant_date": "",
+        "priority_date": "2010-05-27"
+      }
+    },
+    {
+      "event_id": "6ac00bc0d534479a",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Bispecific antibodies against her2",
+      "url": "https://patents.google.com/patent/US20250066506A1/en",
+      "published_at": "2024-03-05",
+      "summary": "Bispecific antibodies which comprise antigen-binding regions binding to two different epitopes of human epidermal growth factor receptor 2 (HER2), and related antibody-based compositions and molecules, are disclosed. Pharmaceutical compositions comprising the antibodies and methods of preparing \u2026",
+      "company_names": [
+        "her2 Bispecific",
+        "Genmab A/S"
+      ],
+      "compound_names": [
+        "genmab"
+      ],
+      "targets": [
+        "HER2"
+      ],
+      "indications": [],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "her2__genmab-a/s",
+      "novelty_score": 0.272,
+      "success_score": 0.515,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "US20250066506A1",
+        "assignee": "Genmab A/S",
+        "grant_date": "",
+        "priority_date": "2011-04-20"
+      }
+    },
+    {
+      "event_id": "3b2f4ca3035ffd4d",
+      "source": "patents",
+      "event_type": "patent_filed",
+      "title": "Monoclonal antibodies against HER2",
+      "url": "https://patents.google.com/patent/AU2021261868B2/en",
+      "published_at": "2021-11-02",
+      "summary": "16. A method of treating a HER2-expressing cancer comprising administering the antibody of any one of the claims 1 to 10. 17. A method of treating cancer, comprising a) selecting a subject suffering from a cancer comprising tumor cells co-expressing HER2 and EGFR and/or HER3, and b) administering \u2026",
+      "company_names": [
+        "Genmab A/S"
+      ],
+      "compound_names": [
+        "genmab"
+      ],
+      "targets": [
+        "EGFR",
+        "HER2",
+        "HER3"
+      ],
+      "indications": [
+        "Ms"
+      ],
+      "trial_phase": null,
+      "modality": null,
+      "program_id": "egfr__genmab-a/s",
+      "novelty_score": 0.352,
+      "success_score": 0.612,
+      "confidence": 0.8,
+      "is_material_update": true,
+      "raw_metadata": {
+        "publication_number": "AU2021261868B2",
+        "assignee": "Genmab A/S",
+        "grant_date": "2025-02-20",
+        "priority_date": "2010-05-27"
+      }
+    }
+  ]
+}
